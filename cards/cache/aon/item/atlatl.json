@@ -1,0 +1,75 @@
+{
+ "ammunition_markdown": "",
+ "bulk": 1,
+ "bulk_raw": "1",
+ "category": "weapon",
+ "damage": "1d6 P",
+ "damage_die": 6,
+ "damage_type": [
+  "Piercing"
+ ],
+ "deity_markdown": "",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "hands": "1",
+ "id": "weapon-329",
+ "item_category": "Weapons",
+ "item_subcategory": "Base Weapons",
+ "legacy_id": [
+  "weapon-644"
+ ],
+ "level": 0,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Weapon 0\"\n    pfs=\"Standard\"\n>\n[Atlatl](/Weapons.aspx?ID=329)\n</title>\n\n<traits>\n<trait label=\"Propulsive\" url=\"/Traits.aspx?ID=191\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Treasure Vault (Remastered)](/Sources.aspx?ID=191) pg. 30\n\n<row gap=\"medium\">\n**Price** 2 sp\n\n**Damage** 1d6 P\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n**Range** 60 ft.\n\n**Reload** 1\n</row>\n\n<row gap=\"medium\">\n**Type** Ranged\n\n**Category** Simple\n\n**Group** [Dart](/WeaponGroups.aspx?ID=6)\n</row>\n\n</column>\n\n---\n\nAtlatls are long, narrow pieces of shaped wood or antler used as levers to hurl [darts](/Weapons.aspx?ID=68) faster and farther than would otherwise be possible. An atlatl uses darts as ammunition.\n\n<title level=\"2\">Critical Specialization Effects</title>\n\n**Source** [Core Rulebook](/Sources.aspx?ID=1) pg. 283\n\nCertain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon.\n\n[Click here for the full rules on Critical Specialization Effects](/Rules.aspx?ID=235).\n\n<document level=\"2\" id=\"weapon-group-6\" />",
+ "name": "Atlatl",
+ "pfs": "Standard",
+ "price": 20,
+ "price_raw": "2 sp",
+ "primary_source": "Treasure Vault (Remastered)",
+ "primary_source_raw": "Treasure Vault (Remastered) pg. 30",
+ "primary_source_category": "Rulebooks",
+ "range": 60,
+ "range_raw": "60 ft.",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2025-06-04",
+ "reload": 1,
+ "reload_raw": "1",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Propulsive\" url=\"/Traits.aspx?ID=191\" />\n</traits>\n\n<additional-info>\n**Source** [Treasure Vault (Remastered)](/Sources.aspx?ID=191) pg. 30\n\n<row gap=\"medium\">\n**Price** 2 sp\n\n**Damage** 1d6 P\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n**Range** 60 ft.\n\n**Reload** 1\n</row>\n\n \n\n<row gap=\"medium\">\n**Category** Simple\n\n**Group** [Dart](/WeaponGroups.aspx?ID=6)\n</row>\n</additional-info>\n\n---\n\n<summary>\nAtlatls are long, narrow pieces of shaped wood or antler used as levers to hurl darts faster and farther than would otherwise be possible. An atlatl \u2026\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Treasure Vault (Remastered)"
+ ],
+ "source_raw": [
+  "Treasure Vault (Remastered) pg. 30"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Treasure Vault (Remastered)](/Sources.aspx?ID=191) pg. 30",
+ "speed": {},
+ "sub_document_id": [
+  "weapon-group-6"
+ ],
+ "summary": "Atlatls are long, narrow pieces of shaped wood or antler used as levers to hurl darts faster and farther than would otherwise be possible. An atlatl \u2026",
+ "summary_markdown": "Atlatls are long, narrow pieces of shaped wood or antler used as levers to hurl darts faster and farther than would otherwise be possible. An atlatl \u2026",
+ "text": "Weapon 0 Atlatl Propulsive Source Treasure Vault (Remastered) pg. 30 Price 2 sp Damage 1d6 P Bulk 1 Hands 1 Range 60 ft. Reload 1 Type Ranged Category Simple Group Dart Atlatls are long, narrow pieces of shaped wood or antler used as levers to hurl darts faster and farther than would otherwise be possible. An atlatl uses darts as ammunition. Critical Specialization Effects Source Core Rulebook pg. 283 Certain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon. Click here for the full rules on Critical Specialization Effects. Weapon Critical Specialization Dart Source Player Core pg. 283 The target takes 1d6 persistent bleed damage. You gain an item bonus to this bleed damage equal to the weapon's item bonus to attack rolls.",
+ "trait": [
+  "Propulsive"
+ ],
+ "trait_group": [
+  "Weapon"
+ ],
+ "trait_markdown": "[Propulsive](/Traits.aspx?ID=191)",
+ "trait_raw": [
+  "Propulsive"
+ ],
+ "type": "Item",
+ "url": "/Weapons.aspx?ID=329",
+ "weakness": {},
+ "weapon_category": "Simple",
+ "weapon_group": "Dart",
+ "weapon_group_markdown": "[Dart](/WeaponGroups.aspx?ID=6)",
+ "weapon_type": "Ranged",
+ "_fetched_at": "2026-11-29T16:50:10-08:00"
+}

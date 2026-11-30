@@ -1,0 +1,105 @@
+{
+ "actions": "Three Actions",
+ "actions_number": 6,
+ "bloodline_markdown": "",
+ "category": "spell",
+ "component": [
+  "material",
+  "somatic",
+  "verbal"
+ ],
+ "domain_markdown": "",
+ "exclude_from_search": true,
+ "is_standard_ancestry_feat": false,
+ "heighten": [
+  "+1"
+ ],
+ "heighten_group": [
+  "1st rank",
+  "Heightened 2nd rank",
+  "Heightened 3rd rank",
+  "Heightened 4th rank",
+  "Heightened 5th rank",
+  "Heightened 6th rank",
+  "Heightened 7th rank",
+  "Heightened 8th rank",
+  "Heightened 9th rank",
+  "Heightened 10th rank"
+ ],
+ "heighten_level": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "id": "spell-641",
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Spell 1\" pfs=\"Limited\">\n[Verdant Sprout](/Spells.aspx?ID=641)\n<actions string=\"Three Actions\" />\n</title>\n\n<spoilers>May contain spoilers from Extinction Curse</spoilers>\n\n<traits>\n<trait label=\"Uncommon\" url=\"/Traits.aspx?ID=159\" />\n<trait label=\"Conjuration\" url=\"/Traits.aspx?ID=33\" />\n<trait label=\"Plant\" url=\"/Traits.aspx?ID=125\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**There is a more recent version of this, [click here to view.](/Spells.aspx?ID=1413)**\n\n**Source** [Pathfinder #151: The Show Must Go On](/Sources.aspx?ID=21) pg. 79, [Rage of Elements](/Sources.aspx?ID=205) pg. 199\n\n**Tradition**\n[Primal](/SpellLists.aspx?Tradition=4)\n\n<row gap=\"medium\">\n\n**Cast** [material](/Rules.aspx?ID=282), [somatic](/Rules.aspx?ID=283), [verbal](/Rules.aspx?ID=284)\n\n \n\n</row>\n\n<row gap=\"medium\">\n**Range** 30 feet\n\n</row>\n\n<row gap=\"medium\">\n\n</row>\n\n</column>\n\n---\n\nYou imbue a single ordinary, inexpensive plant seed with primal energy and throw it onto a surface, where it gradually sprouts into a Medium plant. After 10 minutes, the plant is sturdy enough to provide standard cover, and its space is difficult terrain. The plant is laden with nutritious nuts or fruit sufficient to feed one Medium creature for a day. The plant has AC 10, Hardness 5, and 20 Hit Points.\n\n---\n**Heightened (+1)** You throw an additional seed, which grows into an additional plant within range.",
+ "name": "Verdant Sprout",
+ "pfs": "Limited",
+ "primary_source": "Pathfinder #151: The Show Must Go On",
+ "primary_source_raw": "Pathfinder #151: The Show Must Go On pg. 79",
+ "primary_source_category": "Adventure Paths",
+ "primary_source_group": "Extinction Curse",
+ "range": 30,
+ "range_raw": "30 feet",
+ "rarity": "uncommon",
+ "rarity_id": 2,
+ "release_date": "2020-01-30",
+ "resistance": {},
+ "school": "conjuration",
+ "search_markdown": "<spoilers>May contain spoilers from Extinction Curse</spoilers>\n\n<traits>\n<trait label=\"Uncommon\" url=\"/Traits.aspx?ID=159\" />\n<trait label=\"Conjuration\" url=\"/Traits.aspx?ID=33\" />\n<trait label=\"Plant\" url=\"/Traits.aspx?ID=125\" />\n</traits>\n\n<additional-info>\n**Source** [Pathfinder #151: The Show Must Go On](/Sources.aspx?ID=21) pg. 79, [Rage of Elements](/Sources.aspx?ID=205) pg. 199\n\n**Tradition**\n[Primal](/SpellLists.aspx?Tradition=4)\n\n<row gap=\"medium\">\n\n**Cast** [material](/Rules.aspx?ID=282), [somatic](/Rules.aspx?ID=283), [verbal](/Rules.aspx?ID=284)\n\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n**Range** 30 feet\n\n \n\n \n</row>\n\n<row gap=\"medium\">\n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nYou imbue a single ordinary, inexpensive plant seed with primal energy and throw it onto a surface, where it gradually sprouts into a Medium plant.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Pathfinder #151: The Show Must Go On",
+  "Rage of Elements"
+ ],
+ "source_raw": [
+  "Pathfinder #151: The Show Must Go On pg. 79",
+  "Rage of Elements pg. 199"
+ ],
+ "source_category": [
+  "Adventure Paths",
+  "Rulebooks"
+ ],
+ "source_group": [
+  "Extinction Curse"
+ ],
+ "source_markdown": "[Pathfinder #151: The Show Must Go On](/Sources.aspx?ID=21) pg. 79, [Rage of Elements](/Sources.aspx?ID=205) pg. 199",
+ "speed": {},
+ "spell_type": "Spell",
+ "spoilers": "Extinction Curse",
+ "summary": "You imbue a single ordinary, inexpensive plant seed with primal energy and throw it onto a surface, where it gradually sprouts into a Medium plant.",
+ "summary_markdown": "You imbue a single ordinary, inexpensive plant seed with primal energy and throw it onto a surface, where it gradually sprouts into a Medium plant.",
+ "text": "Spell 1 Verdant Sprout Three Actions May contain spoilers from Extinction Curse Uncommon Conjuration Plant There is a more recent version of this, click here to view. Source Pathfinder #151: The Show Must Go On pg. 79, Rage of Elements pg. 199 Tradition Primal Cast material, somatic, verbal Range 30 feet You imbue a single ordinary, inexpensive plant seed with primal energy and throw it onto a surface, where it gradually sprouts into a Medium plant. After 10 minutes, the plant is sturdy enough to provide standard cover, and its space is difficult terrain. The plant is laden with nutritious nuts or fruit sufficient to feed one Medium creature for a day. The plant has AC 10, Hardness 5, and 20 Hit Points. Heightened (+1) You throw an additional seed, which grows into an additional plant within range.",
+ "tradition": [
+  "Primal"
+ ],
+ "tradition_markdown": "[Primal](/SpellLists.aspx?Tradition=4)",
+ "trait": [
+  "Conjuration",
+  "Plant",
+  "Uncommon"
+ ],
+ "trait_group": [
+  "School",
+  "Creature Type",
+  "Rarity"
+ ],
+ "trait_markdown": "[Conjuration](/Traits.aspx?ID=33), [Plant](/Traits.aspx?ID=125), [Uncommon](/Traits.aspx?ID=159)",
+ "trait_raw": [
+  "Conjuration",
+  "Plant",
+  "Uncommon"
+ ],
+ "type": "Spell",
+ "url": "/Spells.aspx?ID=641",
+ "weakness": {},
+ "_fetched_at": "2026-11-29T16:45:55-08:00"
+}

@@ -1,0 +1,63 @@
+{
+ "base_item_markdown": "",
+ "bulk": 0.1,
+ "bulk_raw": "L",
+ "category": "equipment",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "hands": "-1",
+ "id": "equipment-2758",
+ "item_category": "Adventuring Gear",
+ "item_child_id": [
+  "equipment-2758-2516",
+  "equipment-2758-2517",
+  "equipment-2758-2518",
+  "equipment-2758-2519"
+ ],
+ "legacy_id": [
+  "equipment-58"
+ ],
+ "legacy_name": [
+  "Thieves' Tools"
+ ],
+ "level": 0,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Item 0+\"\n    pfs=\"Standard\"\n>\n[Thieves' Toolkit](/Equipment.aspx?ID=2758)\n</title>\n\n<traits>\n\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 3 gp\n\n<row gap=\"medium\">\n\n**Hands** -1\n\n**Bulk** L\n</row>\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n</column>\n\n---\n\nYou need a thieves' toolkit to [Pick Locks](/Actions.aspx?ID=70) or [Disable Devices](/Actions.aspx?ID=69) (of some types) using the [Thievery](/Skills.aspx?ID=17) skill. If your thieves' toolkit is [broken](/Conditions.aspx?ID=2), you can repair it by replacing the lock picks with replacement picks appropriate to your toolkit; this doesn't require using the [Repair](/Actions.aspx?ID=42) action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it.\n\nYou can use a toolkit with 1 hand if you\u2019re wearing it or 2 if you\u2019re holding it. [See here for details](/Rules.aspx?ID=2207). \n\n<column gap=\"tiny\">\n\n</column>\n\n<title\nlevel=\"2\"\nright=\"Item 0\"\npfs=\"Standard\"\n>\nThieves' Toolkit\n</title>\n\n<traits>\n\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 3 gp\n\n<row gap=\"medium\">\n\n**Bulk** L\n\n</row>\n\n</column>\n\n<title\nlevel=\"2\"\nright=\"Item 0\"\npfs=\"Standard\"\n>\nThieves' Toolkit (Replacement Picks)\n</title>\n\n<traits>\n\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 3 sp\n\n<row gap=\"medium\">\n\n</row>\n\n</column>\n\n<title\nlevel=\"2\"\nright=\"Item 3\"\npfs=\"Standard\"\n>\nThieves' Toolkit (Infiltrator)\n</title>\n\n<traits>\n\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 50 gp\n\n<row gap=\"medium\">\n\n**Bulk** L\n\n</row>\n\n</column>\n\n---\n\nAn infiltrator thieves' toolkit adds a +1 item bonus to checks to Pick Locks and Disable Devices.\n\n<title\nlevel=\"2\"\nright=\"Item 3\"\npfs=\"Standard\"\n>\nThieves' Toolkit (Infiltrator Picks)\n</title>\n\n<traits>\n\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 3 gp\n\n<row gap=\"medium\">\n\n</row>\n\n</column>",
+ "name": "Thieves' Toolkit",
+ "pfs": "Standard",
+ "price": 300,
+ "price_raw": "3 gp",
+ "primary_source": "Player Core",
+ "primary_source_raw": "Player Core pg. 292",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2023-11-15",
+ "resistance": {},
+ "search_markdown": "<traits>\n\n</traits>\n\n<additional-info>\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 292\n\n**Price** 3 gp\n\n<row gap=\"medium\">\n**Hands** -1\n\n \n\n**Bulk** L\n</row>\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nYou need a thieves' toolkit to Pick Locks or Disable Devices (of some types) using the Thievery skill. If your thieves' toolkit is broken, you can \u2026\n</summary>",
+ "skill": [
+  "Thievery"
+ ],
+ "skill_markdown": "[Thievery](/Skills.aspx?ID=50)",
+ "skill_mod": {},
+ "source": [
+  "Player Core"
+ ],
+ "source_raw": [
+  "Player Core pg. 292"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core](/Sources.aspx?ID=216) pg. 292",
+ "speed": {},
+ "spell_markdown": "",
+ "stage_markdown": "",
+ "summary": "You need a thieves' toolkit to Pick Locks or Disable Devices (of some types) using the Thievery skill. If your thieves' toolkit is broken, you can \u2026",
+ "summary_markdown": "You need a thieves' toolkit to Pick Locks or Disable Devices (of some types) using the Thievery skill. If your thieves' toolkit is broken, you can \u2026",
+ "text": "Item 0+ Thieves' Toolkit Source Player Core pg. 292 Price 3 gp Hands -1 Bulk L You need a thieves' toolkit to Pick Locks or Disable Devices (of some types) using the Thievery skill. If your thieves' toolkit is broken, you can repair it by replacing the lock picks with replacement picks appropriate to your toolkit; this doesn't require using the Repair action. If you wear your thieves' toolkit, you can draw and replace it as part of the action that uses it. You can use a toolkit with 1 hand if you\u2019re wearing it or 2 if you\u2019re holding it. See here for details. Item 0 Thieves' Toolkit Source Player Core pg. 292 Price 3 gp Bulk L Item 0 Thieves' Toolkit (Replacement Picks) Source Player Core pg. 292 Price 3 sp Item 3 Thieves' Toolkit (Infiltrator) Source Player Core pg. 292 Price 50 gp Bulk L An infiltrator thieves' toolkit adds a +1 item bonus to checks to Pick Locks and Disable Devices. Item 3 Thieves' Toolkit (Infiltrator Picks) Source Player Core pg. 292 Price 3 gp",
+ "trait_markdown": "",
+ "type": "Item",
+ "url": "/Equipment.aspx?ID=2758",
+ "weakness": {},
+ "_fetched_at": "2026-11-29T16:50:10-08:00"
+}

@@ -1,0 +1,5 @@
+{
+ "hash": "5dc20fe2b77e",
+ "front": "Grow a Medium tree in an unoccupied square. It takes the damage first when an adjacent ally is hit by a Strike.",
+ "back": "Tree: AC 10, 10 HP. When an ally adjacent to it is hit by a Strike, the tree takes the damage first; damage beyond what reduces it to 0 HP goes to the ally. It doesn't impede movement through its square.\nIf in soil and it survives the duration, it remains as an ordinary, non-magical tree that keeps growing. The GM might have it vanish immediately in certain inhospitable places.\nHeightened (+1): The tree has +10 HP."
+}

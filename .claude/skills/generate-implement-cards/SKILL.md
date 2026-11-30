@@ -53,7 +53,7 @@ python3 -I cards/generate_implement_cards.py [--fill FILE]
 A `PROBLEM` line means one of these:
 
 - **Rank not open, or more spells than slots:** this comes from the user's input or their Pathbuilder. Tell them what doesn't fit; don't drop spells on your own.
-- **Value too long for its field:** shorten the stats line, then abbreviate the spell name (e.g. `Subconscious Sugg.`), in a `--fill` entry. Shorten an over-long name or trait in `branch-implements.json`. Re-run.
+- **Value too long for its field:** shorten the stats line, then abbreviate the spell name (e.g. `Subconscious Sugg.`), in a `--fill` entry. A long implement name shrinks to fit on its own, so keep it in full. Shorten a trait, or a name that is too long even at the font floor, in `branch-implements.json`. Re-run.
 - **Characters outside WinAnsi:** replace them and re-run.
 
 Done: the command exits 0 with no `PROBLEM` lines.

@@ -1,0 +1,5 @@
+{
+ "hash": "de445ea8848f",
+ "front": "Exhale a cloud of toxic breath at an enemy's face, dealing poison damage and persistent poison damage.",
+ "back": "1d4 poison and 1d4 persistent poison damage; Fortitude save.\nCrit Success: Unaffected.\nSuccess: Half initial damage, no persistent damage.\nFailure: Full initial and persistent damage.\nCrit Failure: Double initial and persistent damage.\nHeightened (+2): Initial and persistent damage each increase by 1d4."
+}

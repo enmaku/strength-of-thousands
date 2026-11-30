@@ -30,5 +30,21 @@
       "attack": 4,
       "damageBonus": 0
     }
+  },
+  "yggostrus": {
+    "name": "Gauntlets of the Rain-Scribes",
+    "trait": "plant",
+    "held": null,
+    "weapon": {
+      "pathbuilder": "Gauntlets of the Rain-Scribes",
+      "proficiency": "unarmed",
+      "die": "d4",
+      "damageType": "B",
+      "potency": 1,
+      "striking": "",
+      "runes": [],
+      "attack": 5,
+      "damageBonus": 0
+    }
   }
 }

@@ -1,0 +1,108 @@
+{
+ "actions": "Two Actions",
+ "actions_number": 4,
+ "bloodline_markdown": "",
+ "category": "spell",
+ "deity": [
+  "Acavna",
+  "Jaidi",
+  "Uirch",
+  "Verilorn"
+ ],
+ "deity_markdown": "[Acavna](/Deities.aspx?ID=402), [Jaidi](/Deities.aspx?ID=406), [Uirch](/Deities.aspx?ID=560), [Verilorn](/Deities.aspx?ID=696)",
+ "domain_markdown": "",
+ "duration": 60,
+ "duration_raw": "1 minute",
+ "element": [
+  "Wood"
+ ],
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "heighten": [
+  "+1"
+ ],
+ "heighten_group": [
+  "1st rank",
+  "Heightened 2nd rank",
+  "Heightened 3rd rank",
+  "Heightened 4th rank",
+  "Heightened 5th rank",
+  "Heightened 6th rank",
+  "Heightened 7th rank",
+  "Heightened 8th rank",
+  "Heightened 9th rank",
+  "Heightened 10th rank"
+ ],
+ "heighten_level": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "id": "spell-2015",
+ "legacy_id": [
+  "spell-976"
+ ],
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Spell 1\" pfs=\"Standard\">\n[Protector Tree](/Spells.aspx?ID=2015)\n<actions string=\"Two Actions\" />\n</title>\n\n<traits>\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=645\" />\n<trait label=\"Plant\" url=\"/Traits.aspx?ID=668\" />\n<trait label=\"Wood\" url=\"/Traits.aspx?ID=508\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core 2](/Sources.aspx?ID=227) pg. 249\n\n**Tradition**\n[Primal](/SpellLists.aspx?Tradition=4)\n\n**Deities**\n[Acavna](/Deities.aspx?ID=402), [Jaidi](/Deities.aspx?ID=406), [Uirch](/Deities.aspx?ID=560), [Verilorn](/Deities.aspx?ID=696)\n\n<row gap=\"medium\">\n\n \n\n</row>\n\n<row gap=\"medium\">\n**Range** 30 feet\n\n</row>\n\n<row gap=\"medium\">\n\n**Duration** 1 minute\n</row>\n\n</column>\n\n---\n\nA Medium tree suddenly grows in an unoccupied square within range. The tree has AC 10 and 10 Hit Points. Whenever an ally adjacent to the tree is hit by a Strike, the tree interposes its branches and takes the damage first. Any additional damage beyond what it takes to reduce the tree to 0 Hit Points is dealt to the original target. The tree isn't large enough to impede movement through its square.\n\n If the tree is in soil and survives to the end of the spell's duration, it remains as an ordinary, non-magical tree and continues to grow and thrive. The GM might determine that the tree disappears immediately in certain inhospitable situations.\n\n---\n**Heightened (+1)** The tree has an additional 10 Hit Points.",
+ "name": "Protector Tree",
+ "pfs": "Standard",
+ "primary_source": "Player Core 2",
+ "primary_source_raw": "Player Core 2 pg. 249",
+ "primary_source_category": "Rulebooks",
+ "range": 30,
+ "range_raw": "30 feet",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2024-08-01",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=645\" />\n<trait label=\"Plant\" url=\"/Traits.aspx?ID=668\" />\n<trait label=\"Wood\" url=\"/Traits.aspx?ID=508\" />\n</traits>\n\n<additional-info>\n**Source** [Player Core 2](/Sources.aspx?ID=227) pg. 249\n\n**Tradition**\n[Primal](/SpellLists.aspx?Tradition=4)\n\n**Deities**\n[Acavna](/Deities.aspx?ID=402), [Jaidi](/Deities.aspx?ID=406), [Uirch](/Deities.aspx?ID=560), [Verilorn](/Deities.aspx?ID=696)\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n**Range** 30 feet\n\n \n\n \n</row>\n\n<row gap=\"medium\">\n\n**Duration** 1 minute\n</row>\n</additional-info>\n\n---\n\n<summary>\nConjure a tree that guards allies.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Player Core 2"
+ ],
+ "source_raw": [
+  "Player Core 2 pg. 249"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core 2](/Sources.aspx?ID=227) pg. 249",
+ "speed": {},
+ "spell_type": "Spell",
+ "summary": "Conjure a tree that guards allies.",
+ "summary_markdown": "Conjure a tree that guards allies.",
+ "text": "Spell 1 Protector Tree Two Actions Concentrate Manipulate Plant Wood Source Player Core 2 pg. 249 Tradition Primal Deities Acavna, Jaidi, Uirch, Verilorn Range 30 feet Duration 1 minute A Medium tree suddenly grows in an unoccupied square within range. The tree has AC 10 and 10 Hit Points. Whenever an ally adjacent to the tree is hit by a Strike, the tree interposes its branches and takes the damage first. Any additional damage beyond what it takes to reduce the tree to 0 Hit Points is dealt to the original target. The tree isn't large enough to impede movement through its square. If the tree is in soil and survives to the end of the spell's duration, it remains as an ordinary, non-magical tree and continues to grow and thrive. The GM might determine that the tree disappears immediately in certain inhospitable situations. Heightened (+1) The tree has an additional 10 Hit Points.",
+ "tradition": [
+  "Primal"
+ ],
+ "tradition_markdown": "[Primal](/SpellLists.aspx?Tradition=4)",
+ "trait": [
+  "Concentrate",
+  "Manipulate",
+  "Plant",
+  "Wood"
+ ],
+ "trait_group": [
+  "Mechanics",
+  "Creature Type",
+  "Elemental"
+ ],
+ "trait_markdown": "[Concentrate](/Traits.aspx?ID=561), [Manipulate](/Traits.aspx?ID=645), [Plant](/Traits.aspx?ID=668), [Wood](/Traits.aspx?ID=508)",
+ "trait_raw": [
+  "Concentrate",
+  "Manipulate",
+  "Plant",
+  "Wood"
+ ],
+ "type": "Spell",
+ "url": "/Spells.aspx?ID=2015",
+ "weakness": {},
+ "_fetched_at": "2026-11-29T16:50:09-08:00"
+}

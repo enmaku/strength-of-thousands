@@ -1,0 +1,91 @@
+{
+ "actions": "Two Actions",
+ "actions_number": 4,
+ "bloodline_markdown": "",
+ "category": "spell",
+ "domain_markdown": "",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "heighten": [
+  "+2"
+ ],
+ "heighten_group": [
+  "1st rank",
+  "Heightened 3rd rank",
+  "Heightened 5th rank",
+  "Heightened 7th rank",
+  "Heightened 9th rank"
+ ],
+ "heighten_level": [
+  1,
+  3,
+  5,
+  7,
+  9
+ ],
+ "id": "spell-2016",
+ "legacy_id": [
+  "spell-977"
+ ],
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Cantrip 1\" pfs=\"Standard\">\n[Puff of Poison](/Spells.aspx?ID=2016)\n<actions string=\"Two Actions\" />\n</title>\n\n<traits>\n<trait label=\"Cantrip\" url=\"/Traits.aspx?ID=550\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=645\" />\n<trait label=\"Poison\" url=\"/Traits.aspx?ID=669\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core 2](/Sources.aspx?ID=227) pg. 249\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)\n\n<row gap=\"medium\">\n\n \n\n</row>\n\n<row gap=\"medium\">\n**Range** 10 feet\n\n**Target** 1 creature\n</row>\n\n<row gap=\"medium\">\n**Defense**\nFortitude\n\n</row>\n\n</column>\n\n---\n\nYou exhale a shimmering cloud of toxic breath at an enemy's face. The target takes 1d4 poison damage and 1d4 [persistent poison damage](/Conditions.aspx?ID=29), depending on its Fortitude save.\n\n**Critical Success** The creature is unaffected.<br />\n**Success** The target takes half initial damage and no persistent damage.<br />\n**Failure** The target takes full initial and persistent damage.<br />\n**Critical Failure** The target takes double initial and persistent damage.\n\n---\n**Heightened (+2)** The initial poison damage increases by 1d4, and the persistent poison damage increases by 1d4.",
+ "name": "Puff of Poison",
+ "pfs": "Standard",
+ "primary_source": "Player Core 2",
+ "primary_source_raw": "Player Core 2 pg. 249",
+ "primary_source_category": "Rulebooks",
+ "range": 10,
+ "range_raw": "10 feet",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2024-08-01",
+ "resistance": {},
+ "saving_throw": "Fortitude",
+ "saving_throw_markdown": "Fortitude",
+ "search_markdown": "<traits>\n<trait label=\"Cantrip\" url=\"/Traits.aspx?ID=550\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=645\" />\n<trait label=\"Poison\" url=\"/Traits.aspx?ID=669\" />\n</traits>\n\n<additional-info>\n**Source** [Player Core 2](/Sources.aspx?ID=227) pg. 249\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n**Range** 10 feet\n\n \n\n**Target** 1 creature\n</row>\n\n<row gap=\"medium\">\n**Defense**\nFortitude\n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nExhale toxins to poison a foe.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Player Core 2"
+ ],
+ "source_raw": [
+  "Player Core 2 pg. 249"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core 2](/Sources.aspx?ID=227) pg. 249",
+ "speed": {},
+ "spell_type": "Cantrip",
+ "summary": "Exhale toxins to poison a foe.",
+ "summary_markdown": "Exhale toxins to poison a foe.",
+ "target": "1 creature",
+ "target_markdown": "1 creature",
+ "text": "Cantrip 1 Puff of Poison Two Actions Cantrip Concentrate Manipulate Poison Source Player Core 2 pg. 249 Traditions Arcane, Primal Range 10 feet Target 1 creature Defense Fortitude You exhale a shimmering cloud of toxic breath at an enemy's face. The target takes 1d4 poison damage and 1d4 persistent poison damage, depending on its Fortitude save. Critical Success The creature is unaffected. Success The target takes half initial damage and no persistent damage. Failure The target takes full initial and persistent damage. Critical Failure The target takes double initial and persistent damage. Heightened (+2) The initial poison damage increases by 1d4, and the persistent poison damage increases by 1d4.",
+ "tradition": [
+  "Arcane",
+  "Primal"
+ ],
+ "tradition_markdown": "[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)",
+ "trait": [
+  "Cantrip",
+  "Concentrate",
+  "Manipulate",
+  "Poison"
+ ],
+ "trait_group": [
+  "Mechanics",
+  "Poison",
+  "Affliction"
+ ],
+ "trait_markdown": "[Cantrip](/Traits.aspx?ID=550), [Concentrate](/Traits.aspx?ID=561), [Manipulate](/Traits.aspx?ID=645), [Poison](/Traits.aspx?ID=669)",
+ "trait_raw": [
+  "Cantrip",
+  "Concentrate",
+  "Manipulate",
+  "Poison"
+ ],
+ "type": "Spell",
+ "url": "/Spells.aspx?ID=2016",
+ "weakness": {},
+ "_fetched_at": "2026-11-29T16:50:09-08:00"
+}

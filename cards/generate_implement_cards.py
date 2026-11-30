@@ -426,8 +426,12 @@ def footer(page, c, imp, n, of):
 
 
 def name_field(page, imp, n, face, c, y, size):
-    field(page, f"{imp['slug']}.c{n}.{face}.name", fitz.Rect(c.x0 + 6, y, c.x1 - 6, y + size * 1.35), "TiBo", size,
-          True, imp["vals"]["name"], imp, "name")
+    """The implement's name, at size or, for a long one, as much smaller as it takes to fit (down to MIN_PT)."""
+    box = fitz.Rect(c.x0 + 6, y, c.x1 - 6, y + size * 1.35)
+    wide = fitz.get_text_length(imp["vals"]["name"], "tibo", size)
+    if wide > box.width - 4:
+        size = max(MIN_PT, int(size * (box.width - 4) / wide * 4) / 4)  # down to the quarter point
+    field(page, f"{imp['slug']}.c{n}.{face}.name", box, "TiBo", size, True, imp["vals"]["name"], imp, "name")
 
 
 def draw_front(page, i, imp, card, n, of):

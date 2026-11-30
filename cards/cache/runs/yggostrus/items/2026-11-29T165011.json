@@ -1,0 +1,179 @@
+{
+ "version": 1,
+ "timestamp": "2026-11-29T16:50:11-08:00",
+ "hero": "yggostrus",
+ "label": "Yggostrus",
+ "kind": "items",
+ "hero_sha": "63d6429ebfa8",
+ "blacklist_sha": "d23eb12cfa9e",
+ "blacklist": {
+  "categories": [
+   "Adventuring Gear",
+   "Consumables"
+  ],
+  "subcategories": [],
+  "names": []
+ },
+ "hero_context": {
+  "name": "Yggostrus",
+  "class": "Summoner",
+  "dualClass": null,
+  "level": 2,
+  "proficiencies": {
+   "classDC": 2,
+   "perception": 2,
+   "fortitude": 4,
+   "reflex": 2,
+   "will": 4,
+   "heavy": 0,
+   "medium": 0,
+   "light": 0,
+   "unarmored": 2,
+   "advanced": 0,
+   "martial": 0,
+   "simple": 2,
+   "unarmed": 2,
+   "castingArcane": 2,
+   "castingDivine": 0,
+   "castingOccult": 0,
+   "castingPrimal": 0,
+   "acrobatics": 0,
+   "arcana": 0,
+   "athletics": 0,
+   "crafting": 0,
+   "deception": 0,
+   "diplomacy": 2,
+   "intimidation": 2,
+   "medicine": 0,
+   "nature": 2,
+   "occultism": 0,
+   "performance": 0,
+   "religion": 2,
+   "society": 0,
+   "stealth": 0,
+   "survival": 0,
+   "thievery": 2,
+   "piloting": 0,
+   "computers": 0
+  },
+  "feats": [
+   "Dubious Knowledge",
+   "Additional Lore",
+   "Energy Heart",
+   "Dragonet Resistances",
+   "Homing Drake",
+   "Additional Lore",
+   "Magical Understudy",
+   "No Cause for Alarm"
+  ],
+  "specials": [
+   "Dragon Breath",
+   "Dragon Eidolon",
+   "Summoner Spellcasting ",
+   "Act Together",
+   "acid",
+   "Dragon Eidolon",
+   "Manifest Eidolon",
+   "Wings (Dragonet)",
+   "Link Spells ",
+   "Darkvision",
+   "Share Senses",
+   "Primal",
+   "Big Sharp Teeth",
+   "Homing Drake"
+  ],
+  "familiar_abilities": [],
+  "pets": [],
+  "rituals": [],
+  "weapons": [
+   "Atlatl"
+  ],
+  "armor": [],
+  "equipment": [
+   "Thieves' Toolkit",
+   "Wax Key Blank",
+   "Tent (Pup)",
+   "Gauntlets of the Rain-Scribes",
+   "Handwraps of Mighty Blows (+1)"
+  ]
+ },
+ "cards": [
+  {
+   "id": "handwraps-of-mighty-blows-1",
+   "title": "Handwraps of Mighty Blows (+1)",
+   "subtitle": "Item 2",
+   "page": 1,
+   "slot": 1,
+   "render_sha": "0e5457d26b15",
+   "fields": {
+    "title": "f157712f16d3",
+    "subtitle": "0d5cdf91440e",
+    "actions": "dd29ecf524b0",
+    "stats": "2a0c0c3e62e4",
+    "footer": "5e753cd758fb",
+    "front": "3da3a6cc8543",
+    "back": "59e9140837c6",
+    "cited": "feb16fc7d4c7"
+   },
+   "source_sha": "a6e6bba3dc73",
+   "summarized": true,
+   "aon_id": "equipment-3086-3021",
+   "aon_fetched": "2026-11-26T11:03:15-08:00"
+  },
+  {
+   "id": "atlatl",
+   "title": "Atlatl",
+   "subtitle": "Weapon 0",
+   "page": 1,
+   "slot": 2,
+   "render_sha": "3630e49ec709",
+   "fields": {
+    "title": "99a672f99d0e",
+    "subtitle": "78b0d2a54014",
+    "actions": "dd29ecf524b0",
+    "stats": "c67ab01fb121",
+    "footer": "05e5f377bf41",
+    "front": "33d03b79a86d",
+    "back": "2be88ca4242c",
+    "cited": "2be88ca4242c"
+   },
+   "source_sha": "6efa2c1e9487",
+   "summarized": false,
+   "aon_id": "weapon-329",
+   "aon_fetched": "2026-11-29T16:50:10-08:00"
+  }
+ ],
+ "blacklisted": [
+  "Thieves' Toolkit",
+  "Wax Key Blank",
+  "Tent (Pup)"
+ ],
+ "passive": [],
+ "missing": [
+  "Gauntlets of the Rain-Scribes"
+ ],
+ "outputs": [
+  "Yggostrus - Items.pdf",
+  "Yggostrus - Items (Back) pg1.pdf",
+  "2026-11-29/Yggostrus - Items.pdf",
+  "2026-11-29/Yggostrus - Items (Back) pg1.pdf"
+ ],
+ "diff": {
+  "against": "2026-11-22T18:48:48-08:00",
+  "hero_changes": [
+   "level: 1 -> 2",
+   "arcana: trained -> untrained",
+   "feats: +Additional Lore, +Additional Lore, +Magical Understudy, +No Cause for Alarm",
+   "specials: +Dragon Breath, +Summoner Spellcasting , +Link Spells , +Primal, -Breath Weapon, -Link Spells, -Evolution Feat",
+   "weapons: +Atlatl",
+   "equipment: +Thieves' Toolkit, +Wax Key Blank, +Tent (Pup), +Gauntlets of the Rain-Scribes, +Handwraps of Mighty Blows (+1)"
+  ],
+  "new": [
+   "Handwraps of Mighty Blows (+1)",
+   "Atlatl"
+  ],
+  "changed": [],
+  "removed": [],
+  "source_only": []
+ }
+}

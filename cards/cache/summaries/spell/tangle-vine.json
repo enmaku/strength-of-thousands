@@ -1,0 +1,5 @@
+{
+ "hash": "d03cfba88537",
+ "front": "A vine flicks from your hand and lashes the target, slowing or immobilizing it. Make a spell attack roll.",
+ "back": "Spell attack roll.\nCrit Success: Immobilized and -10-foot circumstance penalty to Speeds for 1 round. It can Escape (vs your spell DC) to remove both.\nSuccess: -10-foot circumstance penalty to Speeds for 1 round. It can Escape (vs your spell DC) to remove it.\nFailure: Unaffected.\nHeightened (2nd): Effects last 2 rounds.\nHeightened (4th): Effects last 1 minute."
+}

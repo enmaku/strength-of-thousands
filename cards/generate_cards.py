@@ -7,8 +7,8 @@ No hero means all active heroes (heroes/index.json, minus "active": false); no d
 A hero can be typed loosely: "taraan", "cyan" or "cy-an" all resolve (see resolve_hero).
 
 --diff compares against the hero's last recorded run (cards/cache/runs/): it rebuilds the full PDFs
-if anything printed changed, and also writes a timestamped "(changes ...)" PDF holding only the
-new and changed cards. Removed cards and source-text-only changes are reported in text.
+if anything printed changed, and also writes PDFs holding only the new and changed cards to a dated
+folder, cards/<hero>/<YYYY-MM-DD>/. Removed cards and source-text-only changes are reported in text.
 
 Cards whose text cannot fit on the front at FRONT_MIN pt need an LLM-written summary
 (front + back). The script writes those cards to cards/cache/pending/<hero>-spells.json and
@@ -18,6 +18,7 @@ are cached in cards/cache/summaries/spell/ and reused until the AoN text changes
 import datetime
 import difflib
 import hashlib
+import itertools
 import json
 import re
 import sys
@@ -685,7 +686,7 @@ def build_pdfs(cards, outdir, label, template, kind_label):
     Back pages are separate single-page PDFs, fed through the printer one at a time. Every front
     page gets a back; cards without back text show the frame and title only.
     """
-    # Only this deck's own files: timestamped "(changes ...)" PDFs from earlier diffs must survive.
+    # Only this deck's own files in outdir.
     for old in [outdir / f"{label} - {kind_label}.pdf", *outdir.glob(f"{label} - {kind_label} (Back) pg*.pdf")]:
         old.unlink(missing_ok=True)
     files = []
@@ -932,6 +933,15 @@ def measure_pages(cfg):
     return front_page, front_body, back_page, back_text
 
 
+def changes_dir(outdir, label, kind_label):
+    """Where a deck's diff PDFs go: outdir/<today>, then <today>-2, -3, ... so an earlier diff is never overwritten."""
+    today = datetime.date.today().isoformat()
+    for n in itertools.count(1):
+        folder = outdir / (today if n == 1 else f"{today}-{n}")
+        if not (folder / f"{label} - {kind_label}.pdf").exists():
+            return folder
+
+
 def run(hero_id, kind, diff):
     """Build one hero's deck. Returns "built", "unchanged" (diff found nothing) or "blocked" (summaries needed)."""
     cfg = KINDS[kind]
@@ -1012,10 +1022,11 @@ def run(hero_id, kind, diff):
     elif diff:
         print("full PDFs unchanged (nothing printed changed).")
     if changes_cards:
-        stamp = datetime.datetime.now().strftime("%Y-%m-%d %H%M")
-        pages, back_pages, files = build_pdfs(changes_cards, outdir, label, cfg["template"], f"{kind_label} (changes {stamp})")
-        outputs += files
-        print(f"wrote changes PDF: {len(changes_cards)} card(s), {pages} page(s): {files[0]}")
+        folder = changes_dir(outdir, label, kind_label)
+        folder.mkdir(exist_ok=True)
+        pages, back_pages, files = build_pdfs(changes_cards, folder, label, cfg["template"], kind_label)
+        outputs += [f"{folder.name}/{f}" for f in files]
+        print(f"wrote changes PDF: {len(changes_cards)} card(s), {pages} page(s): {(folder / files[0]).relative_to(ROOT)}")
     print("recorded run:", record_run(hero_id, label, kind, hero, cards, skipped, passive, missing, outputs, diff_info).relative_to(ROOT))
     return "built"
 
