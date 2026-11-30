@@ -13,17 +13,17 @@ Implement details the hero JSON can't hold live in cards/branch-implements.json,
 Pathbuilder weapon that is the implement: its attack, damage and runes are read from the export every run; the stats
 stored beside it are the fallback when the export has no weapon by that name.
 
-The weapon block (a Strike line over, when the implement has runes, a "Runes:" field that wraps between runes) goes on the last face with room: under
-the emblem on an empty back, else at the bottom of a face whose rows still fit beside it, else on one more card. Every
-hero gets it; with no weapon recorded it prints blank to fill in.
+The weapon block (a Strike line over, when the implement has runes, a "Runes:" field that wraps between runes) goes at
+the bottom of the last face whose spell rows still fit beside it, else under the emblem on an empty back, else on one
+more card. Every hero gets it; with no weapon recorded it prints blank to fill in.
 
 Spells come from Pathbuilder's "Other Spells (Staves etc)" caster, by rank, with stats and charge cost from AoN; a rank
 Pathbuilder lists replaces that rank's carried-over slots. With no trait from the file or the last print, a trait
 every Pathbuilder spell shares (ignoring concentrate, manipulate and the like) becomes the binding trait.
 
 Typed values carry over: before replacing a hero's PDFs the script reads every filled field (implement name, trait,
-held benefit, each slot's spell/stats/cost by rank and slot number) and prefills the reprint with them. A held benefit
-still in the branch's stock wording isn't carried, so its +1/+2/+3 follows the tier.
+each slot's spell/stats/cost by rank and slot number) and prefills the reprint with them. The held benefit is printed,
+not a field: change it in cards/branch-implements.json.
 
 --fill overlays a JSON file of spells, strongest of all sources (heroes matched loosely: "taraan", "cyan", "yggo"):
     {"<hero>": {"spells": {"C": ["Daze", {"spell": "Message", "stats": "2 actions - 120'", "cost": "0"}], "1": [...]}}}
@@ -37,7 +37,7 @@ What the script works out (reprint when any of it changes, e.g. on a tier-up or 
   - the held benefit and its +1/+2/+3, from the primary branch and its level
   - charge pips from Pathbuilder spell slots: solid = highest spell rank + 1; dotted = highest rank the hero can
     *prepare* (trace that many when expending a slot; spontaneous-only casters get none)
-Every field stays fillable: implement name, binding trait, held benefit, and each slot's spell, stats and cost.
+Fillable fields: implement name, binding trait, each slot's spell, stats and cost, and the weapon block.
 Nothing printed or typed goes below g.FRONT_MIN. Spells fill faces in order (card 1 front, card 1 back, card 2 front,
 ...) a whole rank at a time; the held benefit and pips are on card 1's front only.
 
@@ -155,7 +155,7 @@ def implement(hero):
     return {
         "hero": hero["displayName"], "slug": hero["slug"],
         "branch": branch, "branch_name": branches[branch]["displayName"], "emblem": emblem,
-        "vals": {"name": "", "trait": "", "held": "", "weapon": "", "runes": "", "spells": {}}, "build": hero["build"], "filled": set(),
+        "vals": {"name": "", "trait": "", "weapon": "", "runes": "", "spells": {}}, "build": hero["build"], "filled": set(),
         "level": level, "tier": tier_of(level), "slots": slots_of(level),
         "held": HELD[branch].format(n=held_bonus(level)),
         "free": highest + 1, "dotted": prepared, "char_level": hero["build"]["level"],
@@ -286,26 +286,30 @@ def draw_pip(page, centre, solid):
 
 # ---------- layout: the same arithmetic plans the cards and draws them ----------
 
-HELD_LINES = 3  # room in the held field for a player's own wording
+TRAIT_W = 52    # the binding-trait box
+BRANCH_PT, BRANCH_FONT = 8, {"fontname": "tahomab", "fontfile": str(g.FONT_DIR / "Tahoma Bold.ttf")}  # under the name
+
+
+HELD_PAD = 8.5  # the held box's left bar and inset, plus a right margin
 
 
 def held_height(s, width):
-    """Height of the held field: its text wrapped in Helvetica at MIN_PT, never fewer than HELD_LINES lines."""
+    """Height of the held box: its text wrapped in Helvetica at MIN_PT, plus padding."""
     lines, line = 1, ""
     for word in s.split():
         trial = f"{line} {word}".strip()
-        if line and fitz.get_text_length(trial, "helv", MIN_PT) > width - 4:
+        if line and fitz.get_text_length(trial, "helv", MIN_PT) > width:
             lines, line = lines + 1, word
         else:
             line = trial
-    return max(lines, HELD_LINES) * MIN_PT * 1.2 + 4
+    return lines * MIN_PT * 1.2 + 5
 
 
 def first_front_header(imp, c):
     """y offsets (relative to c.y0) of each piece on card 1's front, and where its rows start."""
-    lay = {"name": 1, "tier": 18, "bound": 27.5, "rule": 39}
+    lay = {"name": 1, "branch": 15, "bound": 27.5, "rule": 39}
     lay["held"] = lay["rule"] + 6
-    lay["held_h"] = held_height("While held: " + imp["held"], c.width - 4.5)
+    lay["held_h"] = held_height("While held: " + imp["held"], c.width - HELD_PAD)
     lay["pips"] = lay["held"] + lay["held_h"] + 4
     lay["rows"] = lay["pips"] + pip_rows(imp["free"] + imp["dotted"]) * (PIP + PIP_GAP) + 2
     return lay
@@ -360,8 +364,8 @@ def take(groups, height):
 def plan(imp):
     """[{'front': groups, 'back': groups, 'weapon'?: face}, ...] — one entry per physical card.
 
-    Spells fill faces in order. The weapon block then takes the last face with room, latest card's back first: an
-    empty back (under the emblem), or a face whose rows still fit at ROW_MIN beside it; failing that, one more card."""
+    Spells fill faces in order. The weapon block then goes under the spells of the last face whose rows still fit at
+    ROW_MIN beside it; failing that, under the emblem on an empty last back; failing that, on one more card."""
     c = inner(front_body(0)[2])
     rest, cards = list(imp["slots"]), []
     while rest or not cards:
@@ -373,14 +377,16 @@ def plan(imp):
     for n in range(len(cards) - 1, -1, -1):
         for face in ("back", "front"):
             groups = cards[n][face]
-            if face == "back" and not groups:
-                cards[n]["weapon"] = face
-                return cards
+            if not groups:
+                continue
             top = (first_front_header(imp, c)["rows"] if n == 0 else CONT_FRONT_ROWS) if face == "front" else BACK_ROWS
             rows = sum(k for _, k in groups) * ROW_MIN + GROUP_GAP * max(0, len(groups) - 1)
             if rows + need <= rows_area(c, top).height:
                 cards[n]["weapon"] = face
                 return cards
+    if not cards[-1]["back"]:
+        cards[-1]["weapon"] = "back"
+        return cards
     cards.append({"front": [], "back": [], "weapon": "back"})
     return cards
 
@@ -432,10 +438,10 @@ def draw_front(page, i, imp, card, n, of):
     if n == 1:
         lay = first_front_header(imp, c)
         name_field(page, imp, n, "front", c, c.y0 + lay["name"], 12)
-        text(page, fitz.Rect(c.x0, c.y0 + lay["tier"], c.x1, c.y0 + lay["tier"] + 10),
-             f"{imp['tier']} · {imp['branch_name']} {imp['level']}")
+        page.insert_textbox(fitz.Rect(c.x0, c.y0 + lay["branch"], c.x1, c.y0 + lay["branch"] + 14),
+                            f"{imp['branch_name']} {imp['level']}", fontsize=BRANCH_PT, align=1, **BRANCH_FONT)
         lead = "Bound to"
-        lead_w, trait_w = g.text_width("body", lead, MIN_PT), 52
+        lead_w, trait_w = g.text_width("body", lead, MIN_PT), TRAIT_W
         x = (c.x0 + c.x1 - lead_w - 3 - trait_w) / 2
         yb = c.y0 + lay["bound"]
         page.insert_text((x, yb + 7.4), lead, fontsize=MIN_PT, **g.fontkw("body"))
@@ -446,8 +452,10 @@ def draw_front(page, i, imp, card, n, of):
         held = fitz.Rect(c.x0, c.y0 + lay["held"], c.x1, c.y0 + lay["held"] + lay["held_h"])
         page.draw_rect(held, color=None, fill=(0.93, 0.93, 0.93))
         page.draw_line((held.x0, held.y0), (held.x0, held.y1), color=(0, 0, 0), width=1.6)
-        field(page, f"{imp['slug']}.held", held + (2.5, 0, 0, 0), "Helv", MIN_PT, value="While held: " + imp["held"],
-              imp=imp, key="held", multiline=True)
+        box = fitz.Rect(held.x0 + 4.5, held.y0 + 2, held.x0 + c.width - HELD_PAD + 4.5 + 0.5, held.y1 + MIN_PT)
+        if page.insert_textbox(box, "While held: " + imp["held"], fontsize=MIN_PT, fontname="helv",
+                               lineheight=1.2) < 0:
+            raise ValueError(f"{imp['hero']}: held benefit doesn't fit its box")
         pips(page, c.x0, c.x1, c.y0 + lay["pips"], imp["free"], imp["dotted"])
         top = lay["rows"]
     else:
@@ -515,7 +523,7 @@ def carry_over(imp):
                 if parts[0] != imp["slug"] or not v:
                     continue
                 m = re.fullmatch(r"r(\d+)s(\d+)", parts[-2]) if len(parts) > 2 else None
-                if parts[-1] in ("name", "trait", "held", "weapon", "runes"):
+                if parts[-1] in ("name", "trait", "weapon", "runes"):
                     if parts[-1] == "runes":
                         v = " · ".join(x.strip() for x in re.split(r"\s*·\s*|\n", re.sub(r"(?i)^runes:", "", v))
                                        if x.strip())
@@ -634,14 +642,10 @@ def details(imp):
             imp["vals"][key] = v
             imp["filled"].add(key)
     notes += weapon(imp, entry)
-    unprefix = lambda t: re.sub(r"(?i)^while held:\s*", "", t.strip())
-    held, typed = unprefix(entry.get("held") or ""), unprefix(imp["vals"]["held"])
+    held = re.sub(r"(?i)^while held:\s*", "", (entry.get("held") or "").strip())
     if held:
         imp["held"] = held.replace("{n}", str(held_bonus(imp["level"])))
         notes.append("  held benefit from branch-implements.json")
-    elif typed and typed not in {HELD[imp["branch"]].format(n=n) for n in (1, 2, 3)}:
-        imp["held"] = typed
-        notes.append("  held benefit carried over as typed (save it to branch-implements.json, with {n}, to scale it)")
     return notes
 
 

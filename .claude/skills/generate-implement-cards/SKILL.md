@@ -15,7 +15,8 @@ Each field comes from the first source that has it:
 
 | Field | Sources, strongest first |
 |---|---|
-| Implement name, binding trait, held benefit | `cards/branch-implements.json` > typed on the hero's last print > (trait) the one trait every Pathbuilder implement spell shares > (held) the branch's stock benefit |
+| Implement name, binding trait | `cards/branch-implements.json` > typed on the hero's last print > (trait) the one trait every Pathbuilder implement spell shares |
+| Held benefit (printed, not fillable) | `cards/branch-implements.json` > the branch's stock benefit |
 | Weapon (Strike line and runes) | the Pathbuilder weapon `branch-implements.json` names, read live > the stats stored beside that name > typed on the last print |
 | Spells, by rank | `--fill` > Pathbuilder's `Other Spells (Staves etc)` caster > typed on the last print |
 
@@ -72,7 +73,6 @@ Under each `card` line, pass on its notes:
 - `pathbuilder` spells and any inferred binding trait. Suggest saving an inferred trait to `branch-implements.json` once the user confirms it.
 - the `weapon` line and where its stats came from. When it says the named weapon isn't in Pathbuilder, the stats are the stored snapshot; ask whether the item was renamed. Heroes with no weapon recorded print a blank Strike line; offer to identify theirs (see Record).
 - `REPLACED` lines: a stronger source overwrote what was typed.
-- a held benefit carried over as typed: suggest saving it to `branch-implements.json` with `{n}`.
 - `LONG` lines: typed values that overflow their field, which viewers will shrink below the font floor.
 - `DROPPED` lines.
 - AoN lookups that failed.
@@ -88,4 +88,4 @@ One combined set in `cards/implements/`, every hero's cards in roster order:
 | `Branch Implements.pdf` | the fronts, nine cards to a page |
 | `Branch Implements (Back) pgN.pdf` | the backs for front page N, mirrored for a long-edge flip |
 
-Card 1's front carries the implement's name, the binding-trait box, the held-benefit field and the charge pips. Spells fill the faces in order (card 1 front, card 1 back, card 2 front, and so on), one whole rank at a time. A back with no spells shows the branch emblem and the implement's name. The weapon block (Strike line, then a `Runes:` field that wraps between runes, left off when the implement has none) takes the last face with room for it. When none has room it adds a card, which happens when a hero's spells exactly fill their cards. Every field stays fillable. Reprint when a hero's primary branch tier or highest spell rank rises, or when the implement's spells change. Print with form fields included, or flatten first.
+Card 1's front carries the implement's name, the branch and its level, the binding-trait box, the printed held benefit and the charge pips. Spells fill the faces in order (card 1 front, card 1 back, card 2 front, and so on), one whole rank at a time. A back with no spells shows the branch emblem and the implement's name. The weapon block (Strike line, then a `Runes:` field that wraps between runes, left off when the implement has none) goes under the spells on the last face with room for it, else under the emblem on an empty back. When neither has room it adds a card, which happens when a hero's spells exactly fill their cards. Every field except the held benefit stays fillable. Reprint when a hero's primary branch tier or highest spell rank rises, or when the implement's spells change. Print with form fields included, or flatten first.
