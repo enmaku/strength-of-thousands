@@ -236,7 +236,7 @@ async function handleHeroesApi(req, res) {
           return
         }
 
-        let hero = planHeroRefresh(existing, body.build)
+        let hero = planHeroRefresh(existing, body.build, body.pathbuilderId)
         hero = applyStudyAfterRefresh(hero)
         await writeHero(slug, hero)
 

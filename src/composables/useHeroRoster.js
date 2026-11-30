@@ -217,7 +217,7 @@ export function useHeroRoster() {
     return created.slug
   }
 
-  async function refreshHero(slug) {
+  async function refreshHero(slug, idOrUrl) {
     if (!gmMode) return null
 
     const hero = heroes.value[slug]
@@ -225,12 +225,13 @@ export function useHeroRoster() {
       throw new Error('Hero has no stored PathBuilder id')
     }
 
-    const build = await fetchPathbuilderBuild(hero.pathbuilderId)
+    const pathbuilderId = idOrUrl == null ? hero.pathbuilderId : parsePathbuilderId(idOrUrl)
+    const build = await fetchPathbuilderBuild(pathbuilderId)
 
     const res = await fetch(`/api/heroes/${slug}`, {
       method: 'PUT',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ refresh: true, build }),
+      body: JSON.stringify({ refresh: true, build, pathbuilderId }),
     })
 
     if (!res.ok) {

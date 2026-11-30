@@ -83,11 +83,41 @@ onMounted(async () => {
   }
 })
 
+function promptPathbuilderId(slug) {
+  const hero = heroes.value[slug]
+  return new Promise((resolve) => {
+    $q.dialog({
+      title: `Sync ${hero?.displayName ?? 'hero'} from PathBuilder`,
+      message: 'PathBuilder id or JSON URL',
+      prompt: {
+        model: String(hero?.pathbuilderId ?? ''),
+        type: 'text',
+        isValid: (val) => val.trim().length > 0,
+      },
+      cancel: true,
+      ok: { label: 'Sync', color: 'primary' },
+      persistent: false,
+    })
+      .onOk((val) => resolve(val))
+      .onCancel(() => resolve(null))
+      .onDismiss(() => resolve(null))
+  })
+}
+
 async function onRefresh(slug) {
-  refreshingSlug.value = slug
+  let input
   try {
     await ensureHeroLoaded(slug)
-    await refreshHero(slug)
+    input = await promptPathbuilderId(slug)
+  } catch (err) {
+    $q.notify({ type: 'negative', message: err.message })
+    return
+  }
+  if (input === null) return
+
+  refreshingSlug.value = slug
+  try {
+    await refreshHero(slug, input)
     $q.notify({ type: 'positive', message: 'Hero synced from PathBuilder' })
   } catch (err) {
     $q.notify({ type: 'negative', message: err.message })

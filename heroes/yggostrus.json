@@ -1,5 +1,5 @@
 {
-  "pathbuilderId": 453195,
+  "pathbuilderId": 489248,
   "displayName": "Yggostrus",
   "tagline": "Homing-drake dragonet · Summoner · dragon eidolon · Eidolon Contact · he/him",
   "bio": "Yggostrus is a tiny homing-drake dragonet, a dragon cursed into this shape who was found in a forest a hundred years later by a Magaambya druid. He shares his life with a full-sized dragon eidolon, his sealed true strength. He came to the academy to break the curse and get that strength back. He is also curious how mortals live when they aren’t hoarding. Proud and prickly with strangers, he is a polished, sometimes too-sharp diplomat. He has started to see people as his hoard, something to guard rather than gather, though he will still claim he’s only here for the knowledge.",
@@ -7,7 +7,7 @@
     "name": "Yggostrus",
     "class": "Summoner",
     "dualClass": null,
-    "level": 1,
+    "level": 2,
     "xp": 0,
     "ancestry": "Dragonet",
     "heritage": "Homing Drake",
@@ -88,7 +88,7 @@
       "castingOccult": 0,
       "castingPrimal": 0,
       "acrobatics": 0,
-      "arcana": 2,
+      "arcana": 0,
       "athletics": 0,
       "crafting": 0,
       "deception": 0,
@@ -115,11 +115,11 @@
         1
       ],
       [
-        "Homing Drake",
+        "Additional Lore",
         null,
-        "Heritage",
+        "General Feat",
         1,
-        "Heritage Feat",
+        "ad1a0abc-7a80-45f5-b163-2735bb756c7f",
         "standardChoice",
         null
       ],
@@ -140,57 +140,154 @@
         "Dragonet Feat 1",
         "standardChoice",
         null
+      ],
+      [
+        "Homing Drake",
+        null,
+        "Heritage",
+        1,
+        "Heritage Feat",
+        "standardChoice",
+        null
+      ],
+      [
+        "Additional Lore",
+        null,
+        "General Feat",
+        1,
+        "3099e98f-cfa5-4fb0-9bb3-ec67cdc48bf6",
+        "standardChoice",
+        null
+      ],
+      [
+        "Magical Understudy",
+        null,
+        "Class Feat",
+        2,
+        "Summoner Feat 2",
+        "standardChoice",
+        null
+      ],
+      [
+        "No Cause for Alarm",
+        null,
+        "Skill Feat",
+        2,
+        "Skill Feat 2",
+        "standardChoice",
+        null
       ]
     ],
     "specials": [
+      "Dragon Breath",
       "Dragon Eidolon",
-      "Breath Weapon",
-      "Manifest Eidolon",
+      "Summoner Spellcasting ",
       "Act Together",
-      "Share Senses",
-      "Link Spells",
-      "Evolution Feat",
-      "Darkvision",
-      "Big Sharp Teeth",
-      "Wings (Dragonet)",
-      "Dragon Eidolon",
       "acid",
+      "Dragon Eidolon",
+      "Manifest Eidolon",
+      "Wings (Dragonet)",
+      "Link Spells ",
+      "Darkvision",
+      "Share Senses",
+      "Primal",
+      "Big Sharp Teeth",
       "Homing Drake"
     ],
     "lores": [
       [
         "Dragon Eidolon",
         2
+      ],
+      [
+        "Forest",
+        2
+      ],
+      [
+        "Academia",
+        2
       ]
     ],
-    "equipmentContainers": {},
-    "equipment": [],
+    "equipmentContainers": {
+      "22fcb3ad-2c04-4e64-ac12-25ccb226fc32": {
+        "containerName": "Unnamed Container",
+        "bagOfHolding": false,
+        "backpack": false,
+        "augmentations": false
+      }
+    },
+    "equipment": [
+      [
+        "Thieves' Toolkit",
+        1,
+        "Invested"
+      ],
+      [
+        "Wax Key Blank",
+        1,
+        "Invested"
+      ],
+      [
+        "Tent (Pup)",
+        1,
+        "Invested"
+      ],
+      [
+        "Gauntlets of the Rain-Scribes",
+        1,
+        "Invested"
+      ],
+      [
+        "Handwraps of Mighty Blows (+1)",
+        1,
+        "Invested"
+      ]
+    ],
     "specificProficiencies": {
       "trained": [],
       "expert": [],
       "master": [],
       "legendary": []
     },
-    "weapons": [],
+    "weapons": [
+      {
+        "name": "Atlatl",
+        "qty": 1,
+        "prof": "simple",
+        "die": "d6",
+        "pot": 0,
+        "str": "",
+        "mat": null,
+        "display": "Atlatl",
+        "runes": [],
+        "damageType": "P",
+        "attack": 6,
+        "damageBonus": 0,
+        "extraDamage": [],
+        "increasedDice": false,
+        "isInventor": false,
+        "grade": ""
+      }
+    ],
     "money": {
       "cp": 0,
-      "sp": 0,
-      "gp": 15,
+      "sp": 2,
+      "gp": 50,
       "pp": 0
     },
     "armor": [],
     "spellCasters": [
       {
         "name": "Summoner",
-        "magicTradition": "arcane",
+        "magicTradition": "primal",
         "spellcastingType": "spontaneous",
         "ability": "cha",
-        "proficiency": 2,
+        "proficiency": 0,
         "focusPoints": 0,
         "innate": false,
         "perDay": [
           5,
-          1,
+          2,
           0,
           0,
           0,
@@ -209,14 +306,15 @@
               "Daze",
               "Protect Companion",
               "Timber",
-              "Root Reading"
+              "Root Reading",
+              "Stabilize"
             ]
           },
           {
             "spellLevel": 1,
             "list": [
               "Weave Wood",
-              "Flourishing Flora"
+              "Protector Tree"
             ]
           }
         ],
@@ -254,14 +352,121 @@
         ],
         "prepared": [],
         "blendedSpells": []
+      },
+      {
+        "name": "Other Spells (Staves etc)",
+        "magicTradition": "arcane",
+        "spellcastingType": "prepared",
+        "ability": "cha",
+        "proficiency": 2,
+        "focusPoints": 0,
+        "innate": false,
+        "perDay": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "spells": [
+          {
+            "spellLevel": 0,
+            "list": [
+              "Take Root"
+            ]
+          },
+          {
+            "spellLevel": 1,
+            "list": [
+              "Verdant Sprout"
+            ]
+          },
+          {
+            "spellLevel": 2,
+            "list": []
+          },
+          {
+            "spellLevel": 3,
+            "list": []
+          },
+          {
+            "spellLevel": 4,
+            "list": []
+          },
+          {
+            "spellLevel": 5,
+            "list": []
+          },
+          {
+            "spellLevel": 6,
+            "list": []
+          },
+          {
+            "spellLevel": 7,
+            "list": []
+          },
+          {
+            "spellLevel": 8,
+            "list": []
+          },
+          {
+            "spellLevel": 9,
+            "list": []
+          },
+          {
+            "spellLevel": 10,
+            "list": []
+          }
+        ],
+        "prepared": [],
+        "blendedSpells": []
+      },
+      {
+        "name": "Eidolon",
+        "magicTradition": "arcane",
+        "spellcastingType": "prepared",
+        "ability": "cha",
+        "proficiency": 2,
+        "focusPoints": 0,
+        "innate": false,
+        "perDay": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "spells": [
+          {
+            "spellLevel": 0,
+            "list": [
+              "Puff of Poison",
+              "Tangle Vine"
+            ]
+          }
+        ],
+        "prepared": [],
+        "blendedSpells": []
       }
     ],
     "focusPoints": 1,
     "focus": {
-      "arcane": {
+      "primal": {
         "cha": {
           "abilityBonus": 4,
-          "proficiency": 2,
+          "proficiency": 0,
           "itemBonus": 0,
           "focusCantrips": [
             "Boost Eidolon"
@@ -274,10 +479,10 @@
     },
     "formula": [],
     "acTotal": {
-      "acProfBonus": 3,
+      "acProfBonus": 4,
       "acAbilityBonus": 2,
       "acItemBonus": 0,
-      "acTotal": 15,
+      "acTotal": 16,
       "shieldBonus": null
     },
     "pets": [],

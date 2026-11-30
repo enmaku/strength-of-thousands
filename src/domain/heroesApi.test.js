@@ -55,4 +55,23 @@ describe('planHeroRefresh', () => {
     expect(refreshed.relationships).toEqual({ 'anchor-root': 4 })
     expect(refreshed.pathbuilderId).toBe(450903)
   })
+
+  it('stores a new pathbuilder id when one is given', () => {
+    const existing = {
+      pathbuilderId: 450903,
+      displayName: 'Old',
+      build: { name: 'Old', level: 1 },
+      relationships: { 'anchor-root': 4 },
+    }
+
+    const refreshed = planHeroRefresh(existing, taraanBuild, 489248)
+    expect(refreshed.pathbuilderId).toBe(489248)
+    expect(refreshed.build).toEqual(taraanBuild)
+    expect(refreshed.relationships).toEqual({ 'anchor-root': 4 })
+  })
+
+  it('rejects a non-integer pathbuilder id', () => {
+    const existing = { pathbuilderId: 450903, build: { name: 'Old' } }
+    expect(() => planHeroRefresh(existing, taraanBuild, 'abc')).toThrow(HeroImportError)
+  })
 })

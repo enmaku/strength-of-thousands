@@ -33,9 +33,14 @@ export function planHeroImportWithCatalog(build, pathbuilderId, roster, catalogS
   }
 }
 
-export function planHeroRefresh(existingHero, freshBuild) {
+export function planHeroRefresh(existingHero, freshBuild, pathbuilderId) {
   if (!existingHero?.pathbuilderId) {
     throw new HeroImportError('Hero has no stored PathBuilder id', 400)
   }
-  return mergeHeroUpdate(existingHero, freshBuild)
+  const merged = mergeHeroUpdate(existingHero, freshBuild)
+  if (pathbuilderId === undefined || pathbuilderId === null) return merged
+  if (!Number.isInteger(pathbuilderId) || pathbuilderId <= 0) {
+    throw new HeroImportError('Invalid PathBuilder id', 400)
+  }
+  return { ...merged, pathbuilderId }
 }
