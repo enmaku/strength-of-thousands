@@ -7,8 +7,11 @@ No hero means all active heroes (heroes/index.json, minus "active": false); no d
 A hero can be typed loosely: "taraan", "cyan" or "cy-an" all resolve (see resolve_hero).
 
 --diff compares against the hero's last recorded run (cards/cache/runs/): it rebuilds the full PDFs
-if anything printed changed, and also writes PDFs holding only the new and changed cards to a dated
-folder, cards/<hero>/<YYYY-MM-DD>/. Removed cards and source-text-only changes are reported in text.
+if anything printed changed, and also writes one PDF holding only the new and changed cards of all three
+decks, mixed nine to a page (laid out by generate_custom_cards.py), to a dated folder,
+cards/<hero>/<YYYY-MM-DD>/<Name> - Cards.pdf. Removed cards and source-text-only changes are reported in
+text. A diff builds nothing for a hero until every deck's summaries are written, so the changes of all
+decks land in the same file.
 
 Cards whose text cannot fit on the front at FRONT_MIN pt need an LLM-written summary
 (front + back). The script writes those cards to cards/cache/pending/<hero>-spells.json and
@@ -933,17 +936,55 @@ def measure_pages(cfg):
     return front_page, front_body, back_page, back_text
 
 
-def changes_dir(outdir, label, kind_label):
-    """Where a deck's diff PDFs go: outdir/<today>, then <today>-2, -3, ... so an earlier diff is never overwritten."""
+CHANGES_NAME = "{label} - Cards"  # the diff page in cards/<hero>/<date>/
+
+
+def changes_dir(hero_id, label):
+    """Where a hero's diff PDFs go: cards/<hero>/<today>, then <today>-2, -3, ... so an earlier diff is never overwritten."""
     today = datetime.date.today().isoformat()
     for n in itertools.count(1):
-        folder = outdir / (today if n == 1 else f"{today}-{n}")
-        if not (folder / f"{label} - {kind_label}.pdf").exists():
+        folder = CARDS / hero_id / (today if n == 1 else f"{today}-{n}")
+        if not (folder / f"{CHANGES_NAME.format(label=label)}.pdf").exists():
             return folder
 
 
-def run(hero_id, kind, diff):
-    """Build one hero's deck. Returns "built", "unchanged" (diff found nothing) or "blocked" (summaries needed)."""
+def build_changes(hero_id, label, changes):
+    """One mixed-deck page set from [(kind, card)], composed as generate_custom_cards.py does. Returns (folder, files)."""
+    sys.modules.setdefault("generate_cards", sys.modules[__name__])  # so the custom script shares this module's state
+    sys.path.insert(0, str(CARDS))
+    import generate_custom_cards as custom
+    folder = changes_dir(hero_id, label)
+    chunks = [changes[i:i + 9] for i in range(0, len(changes), 9)]
+    files = custom.build(chunks, CHANGES_NAME.format(label=label), folder)
+    custom.slot_map(chunks)
+    return folder, files
+
+
+def needs_summaries(hero_id, kind):
+    """Write the deck's pending file and return True if any card still needs a summary; clear it otherwise."""
+    cfg = KINDS[kind]
+    KIND.update(name=kind, cache=cfg["aon"])
+    hero = json.loads((ROOT / "heroes" / f"{hero_id}.json").read_text())
+    HERO_CLASSES.clear()
+    HERO_CLASSES.update(c for c in (hero["build"].get("class"), hero["build"].get("dualClass")) if c)
+    cards = collect_cards(hero, kind)[0]
+    todo, pending_file = resolve_summaries(cards, hero_id, *measure_pages(cfg))
+    if not todo:
+        pending_file.unlink(missing_ok=True)
+        return False
+    PENDING.mkdir(parents=True, exist_ok=True)
+    pending_file.write_text(json.dumps({"hero": hero_id, "instructions": INSTRUCTIONS, "cards": todo}, indent=1))
+    print(f"{kind}: {len(todo)} card(s) need a summary (or a shorter one). Wrote {pending_file}")
+    for e in todo:
+        print(f"  - {e['name']}: {e['problem']}")
+    return True
+
+
+def run(hero_id, kind, diff, changes_out=None):
+    """Build one hero's deck. Returns "built", "unchanged" (diff found nothing) or "blocked" (summaries needed).
+
+    In a diff the new and changed cards are appended to changes_out as (kind, card) and the run record names
+    the mixed page they will go on; main() builds that page once every deck has run."""
     cfg = KINDS[kind]
     KIND.update(name=kind, cache=cfg["aon"])
     hero = json.loads((ROOT / "heroes" / f"{hero_id}.json").read_text())
@@ -1022,11 +1063,9 @@ def run(hero_id, kind, diff):
     elif diff:
         print("full PDFs unchanged (nothing printed changed).")
     if changes_cards:
-        folder = changes_dir(outdir, label, kind_label)
-        folder.mkdir(exist_ok=True)
-        pages, back_pages, files = build_pdfs(changes_cards, folder, label, cfg["template"], kind_label)
-        outputs += [f"{folder.name}/{f}" for f in files]
-        print(f"wrote changes PDF: {len(changes_cards)} card(s), {pages} page(s): {(folder / files[0]).relative_to(ROOT)}")
+        changes_out.extend((kind, c) for c in changes_cards)
+        outputs.append(f"{changes_dir(hero_id, label).name}/{CHANGES_NAME.format(label=label)}.pdf")
+        print(f"{len(changes_cards)} new/changed card(s) go on the changes page")
     print("recorded run:", record_run(hero_id, label, kind, hero, cards, skipped, passive, missing, outputs, diff_info).relative_to(ROOT))
     return "built"
 
@@ -1085,9 +1124,23 @@ def main():
     heroes = active_heroes() if query in ("", "all") else [resolve_hero(query)]
     results = []
     for h in heroes:
+        if diff:  # all decks' summaries first, so one deck's changes never land on a page without the others'
+            print(f"\n===== {h} (diff): checking summaries =====")
+            if [k for k in kinds if needs_summaries(h, k)]:
+                print("Nothing built or recorded for this hero. Fill in 'front' and 'back', then re-run this command.")
+                results += [(h, k, "blocked") for k in kinds]
+                continue
+        changes = []
         for k in kinds:
             print(f"\n===== {h} / {k}{' (diff)' if diff else ''} =====")
-            results.append((h, k, run(h, k, diff)))
+            results.append((h, k, run(h, k, diff, changes)))
+        if changes:
+            label = json.loads((ROOT / "heroes" / f"{h}.json").read_text())["build"]["name"].split()[0]
+            print(f"\n===== {h}: changes page =====")
+            folder, files = build_changes(h, label, changes)
+            print(f"\nwrote changes PDF: {len(changes)} card(s) to {folder.relative_to(ROOT)}:")
+            for f in files:
+                print("  ", f)
     print("\n===== summary =====")
     for h, k, status in results:
         print(f"  {h:22} {k:8} {status}")
