@@ -1,0 +1,40 @@
+{
+ "category": "class-feature",
+ "class": "Druid",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "id": "class-feature-667",
+ "legacy_id": [
+  "class-6"
+ ],
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Class Feature 1\">[Anathema](/Classes.aspx?ID=34)</title>\n\n<column gap=\"tiny\">\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 122\n\n**Class** Druid\n</column>\n\n---\n\nAs stewards of the natural order, druids find affronts to nature anathema. If you repeatedly perform these acts, you lose your magical abilities from the druid class, including your druid spellcasting and the benefits of your order. These abilities can be regained only if you demonstrate your repentance with an [_atone_](/Rituals.aspx?ID=2) ritual. The following acts are anathema to all druids.\n\n **Anathema** despoil natural places, consume more natural resources than you require to live comfortably, teach the [Wildsong](/Languages.aspx?ID=116) to non-druids.\n\n Your choice of druidic order adds further anathema, as detailed in the order's entry",
+ "name": "Anathema",
+ "primary_source": "Player Core",
+ "primary_source_raw": "Player Core pg. 122",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2023-11-15",
+ "resistance": {},
+ "search_markdown": "<additional-info>\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 122\n\n**Class** Druid\n</additional-info>\n\n---\n\n<summary>\nAs stewards of the natural order, druids find affronts to nature anathema. If you repeatedly perform these acts, you lose your magical abilities from \u2026\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Player Core"
+ ],
+ "source_raw": [
+  "Player Core pg. 122"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core](/Sources.aspx?ID=216) pg. 122",
+ "speed": {},
+ "summary": "As stewards of the natural order, druids find affronts to nature anathema. If you repeatedly perform these acts, you lose your magical abilities from \u2026",
+ "summary_markdown": "As stewards of the natural order, druids find affronts to nature anathema. If you repeatedly perform these acts, you lose your magical abilities from \u2026",
+ "text": "Class Feature 1 Anathema Source Player Core pg. 122 Class Druid As stewards of the natural order, druids find affronts to nature anathema. If you repeatedly perform these acts, you lose your magical abilities from the druid class, including your druid spellcasting and the benefits of your order. These abilities can be regained only if you demonstrate your repentance with an atone ritual. The following acts are anathema to all druids. Anathema despoil natural places, consume more natural resources than you require to live comfortably, teach the Wildsong to non-druids. Your choice of druidic order adds further anathema, as detailed in the order's entry",
+ "type": "Class Feature",
+ "url": "/Classes.aspx?ID=34",
+ "weakness": {},
+ "_fetched_at": "2026-12-05T12:33:55-08:00"
+}

@@ -1,6 +1,22 @@
 {
+  "cy-an-copperbottom": {
+    "name": "Wema",
+    "trait": "healing",
+    "held": null,
+    "weapon": {
+      "pathbuilder": "Wema",
+      "proficiency": "simple",
+      "die": "d6",
+      "damageType": "B",
+      "potency": 0,
+      "striking": "",
+      "runes": [],
+      "attack": 7,
+      "damageBonus": 3
+    }
+  },
   "lithrei-woeborn": {
-    "name": null,
+    "name": "Marrow",
     "trait": "mental",
     "held": null,
     "weapon": {
@@ -15,10 +31,26 @@
       "damageBonus": 0
     }
   },
+  "solanum-calabash": {
+    "name": "Corposant",
+    "trait": "electricity",
+    "held": null,
+    "weapon": {
+      "pathbuilder": "Staff",
+      "proficiency": "simple",
+      "die": "d8",
+      "damageType": "B",
+      "potency": 0,
+      "striking": "",
+      "runes": [],
+      "attack": 8,
+      "damageBonus": 4
+    }
+  },
   "taraan-skyseeker": {
     "name": "Margent",
     "trait": "mental",
-    "held": null,
+    "held": "+{n} circumstance to Diplomacy to Make an Impression or Request, and to Society to Recall Knowledge about settlements and cultures you have visited.",
     "weapon": {
       "pathbuilder": "Margent",
       "proficiency": "simple",
