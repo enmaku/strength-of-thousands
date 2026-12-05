@@ -1,0 +1,5 @@
+{
+ "hash": "fc63ad848cbb",
+ "front": "Tendrils of darkness rip along a line, dealing void damage and persistent bleed to living creatures in it.",
+ "back": "Living creatures in the line: 2d4 void + 1 persistent bleed, basic Fortitude save.\nCrit Success: Unaffected.\nSuccess: Half void damage, no bleed.\nFailure: Full damage.\nCrit Failure: Double void and double bleed.\nHeightened (+1): +2d4 void, +1 persistent bleed."
+}

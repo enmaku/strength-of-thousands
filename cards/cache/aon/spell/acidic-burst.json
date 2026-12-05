@@ -1,0 +1,108 @@
+{
+ "actions": "Two Actions",
+ "actions_number": 4,
+ "area": [
+  5
+ ],
+ "area_markdown": "5-foot [emanation](/Rules.aspx?ID=2387)",
+ "area_raw": "5-foot {{rules 2387 \"emanation\"}}",
+ "area_type": [
+  "emanation"
+ ],
+ "bloodline_markdown": "",
+ "category": "spell",
+ "deity": [
+  "Geryon",
+  "Oaur-Ooung"
+ ],
+ "deity_markdown": "[Geryon](/Deities.aspx?ID=398), [Oaur-Ooung](/Deities.aspx?ID=585)",
+ "domain_markdown": "",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "heighten": [
+  "+1"
+ ],
+ "heighten_group": [
+  "1st rank",
+  "Heightened 2nd rank",
+  "Heightened 3rd rank",
+  "Heightened 4th rank",
+  "Heightened 5th rank",
+  "Heightened 6th rank",
+  "Heightened 7th rank",
+  "Heightened 8th rank",
+  "Heightened 9th rank",
+  "Heightened 10th rank"
+ ],
+ "heighten_level": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "id": "spell-2340",
+ "legacy_id": [
+  "spell-565"
+ ],
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Spell 1\" pfs=\"Standard\">\n[Acidic Burst](/Spells.aspx?ID=2340)\n<actions string=\"Two Actions\" />\n</title>\n\n<traits>\n<trait label=\"Acid\" url=\"/Traits.aspx?ID=3\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=32\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=104\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Divine Mysteries](/Sources.aspx?ID=234) pg. 256\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)\n\n**Deities**\n[Geryon](/Deities.aspx?ID=398), [Oaur-Ooung](/Deities.aspx?ID=585)\n\n<row gap=\"medium\">\n\n \n\n</row>\n\n<row gap=\"medium\">\n\n**Area** 5-foot [emanation](/Rules.aspx?ID=2387)\n\n</row>\n\n<row gap=\"medium\">\n**Defense**\n[basic](/Rules.aspx?ID=2297) reflex\n\n</row>\n\n</column>\n\n---\n\nYou create a shell of [acid](/Traits.aspx?ID=524) around yourself that immediately bursts outward, dealing 2d6 acid damage to each creature in the area with a basic Reflex save.\n\n---\n**Heightened (+1)** The damage increases by 2d6.",
+ "name": "Acidic Burst",
+ "pfs": "Standard",
+ "primary_source": "Divine Mysteries",
+ "primary_source_raw": "Divine Mysteries pg. 256",
+ "primary_source_category": "Lost Omens",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2025-01-30",
+ "resistance": {},
+ "saving_throw": "basic reflex",
+ "saving_throw_markdown": "[basic](/Rules.aspx?ID=2297) reflex",
+ "search_markdown": "<traits>\n<trait label=\"Acid\" url=\"/Traits.aspx?ID=3\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=32\" />\n<trait label=\"Manipulate\" url=\"/Traits.aspx?ID=104\" />\n</traits>\n\n<additional-info>\n**Source** [Divine Mysteries](/Sources.aspx?ID=234) pg. 256\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)\n\n**Deities**\n[Geryon](/Deities.aspx?ID=398), [Oaur-Ooung](/Deities.aspx?ID=585)\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n \n\n**Area** 5-foot [emanation](/Rules.aspx?ID=2387)\n\n \n</row>\n\n<row gap=\"medium\">\n**Defense**\n[basic](/Rules.aspx?ID=2297) reflex\n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nYou create a shell of acid around yourself that immediately bursts outward\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Divine Mysteries"
+ ],
+ "source_raw": [
+  "Divine Mysteries pg. 256"
+ ],
+ "source_category": [
+  "Lost Omens"
+ ],
+ "source_markdown": "[Divine Mysteries](/Sources.aspx?ID=234) pg. 256",
+ "speed": {},
+ "spell_type": "Spell",
+ "summary": "You create a shell of acid around yourself that immediately bursts outward",
+ "summary_markdown": "You create a shell of acid around yourself that immediately bursts outward",
+ "text": "Spell 1 Acidic Burst Two Actions Acid Concentrate Manipulate Source Divine Mysteries pg. 256 Traditions Arcane, Primal Deities Geryon, Oaur-Ooung Area 5-foot emanation Defense basic reflex You create a shell of acid around yourself that immediately bursts outward, dealing 2d6 acid damage to each creature in the area with a basic Reflex save. Heightened (+1) The damage increases by 2d6.",
+ "tradition": [
+  "Arcane",
+  "Primal"
+ ],
+ "tradition_markdown": "[Arcane](/SpellLists.aspx?Tradition=1), [Primal](/SpellLists.aspx?Tradition=4)",
+ "trait": [
+  "Acid",
+  "Concentrate",
+  "Manipulate"
+ ],
+ "trait_group": [
+  "Energy",
+  "Monster",
+  "Mechanics"
+ ],
+ "trait_markdown": "[Acid](/Traits.aspx?ID=3), [Concentrate](/Traits.aspx?ID=32), [Manipulate](/Traits.aspx?ID=104)",
+ "trait_raw": [
+  "Acid",
+  "Concentrate",
+  "Manipulate"
+ ],
+ "type": "Spell",
+ "url": "/Spells.aspx?ID=2340",
+ "weakness": {},
+ "_fetched_at": "2026-12-04T23:54:15-08:00"
+}

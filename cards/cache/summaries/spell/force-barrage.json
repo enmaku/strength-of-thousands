@@ -1,0 +1,5 @@
+{
+ "hash": "32ef02ae6dbb",
+ "front": "Fire shards of force that automatically hit for 1d4+1 each: one shard per action spent (up to 3), each aimed at any creature you can see.",
+ "back": "Each shard automatically hits for 1d4+1 force damage.\n1 action: 1 shard; 2 actions: 2; 3 actions: 3.\nChoose each shard's target individually (must be seen). Multiple shards on one target: combine damage before resistances, weaknesses, bonuses, etc.\nHeightened (+2): +1 shard per action spent."
+}

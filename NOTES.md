@@ -31,7 +31,8 @@ Open: `open reference/sot-nantambu.html` (or sibling paths)
 
 ### Sessions (per-table prep — Quasar GM prep → Sessions)
 
-- Session 8 Prep — `lessons/0021-session-8-prep.html` (**next** — stump library back half, return to Ot, five owed PC beats)
+- Session 9 Prep — `lessons/0022-session-9-prep.html` (**next** — upkeep first, Koride hand-in, then the Starday Tournament moved up from S12)
+- Session 8 Prep — `lessons/0021-session-8-prep.html` (**played** — stump finished, Ot, Monochrome Murmurs, Bug Problems pulled forward)
 - Session 7 Prep — `lessons/0020-session-7-prep.html` (**played, partial** — briefing + scrit fight + front half; see session log)
 - Session 6 Prep — `lessons/0019-session-6-prep.html` (**played** — full downtime semester; see session log + `session-06/edited.json`)
 - Session 5 Prep — `lessons/0016-session-5-prep.html` (**played** — Uzunjati + Intro Ceremony; see session log + `session-05/edited.json`)

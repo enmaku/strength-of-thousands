@@ -1,0 +1,68 @@
+{
+ "access": "follower of Pharasma\r\n",
+ "base_item_markdown": "",
+ "bulk": 0,
+ "category": "equipment",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "id": "equipment-572",
+ "item_category": "Worn Items",
+ "item_subcategory": "Other Worn Items",
+ "level": 2,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Item 2\"\n    pfs=\"Standard\"\n>\n[Necklace of Knives](/Equipment.aspx?ID=572)\n</title>\n\n<traits>\n<trait label=\"Uncommon\" url=\"/Traits.aspx?ID=159\" />\n<trait label=\"Conjuration\" url=\"/Traits.aspx?ID=33\" />\n<trait label=\"Invested\" url=\"/Traits.aspx?ID=98\" />\n<trait label=\"Magical\" url=\"/Traits.aspx?ID=103\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Gods &amp; Magic](/Sources.aspx?ID=17) pg. 123\n\n**Price** 25 gp\n\n<row gap=\"medium\">\n\n**Usage** worn\n\n</row>\n\n**Access** follower of Pharasma\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n</column>\n\n---\n\nThis necklace strung with miniature stone throwing knives. As long as you wear it, you are never without a weapon, a crude surgical tool, or stake for a vampire, if necessary in following Pharasma\u2019s teachings.\n\n**Activate** <actions string=\"Single Action\" /> Interact;     **Effect** You pluck a miniature knife from the necklace, and it grows into a normal stone, steel, or wooden _[dagger](/Weapons.aspx?ID=3)_ for as long as you hold it, fading away 1 round after it leaves your hand. No matter how many knives you pull from the necklace, you never seem to deplete them. Wooden daggers from the necklace are as effective as ordinary steel daggers and can be useful to stake vampires.\n\n<column gap=\"tiny\">\n\n</column>",
+ "name": "Necklace of Knives",
+ "pfs": "Standard",
+ "price": 2500,
+ "price_raw": "25 gp",
+ "primary_source": "Gods & Magic",
+ "primary_source_raw": "Gods & Magic pg. 123",
+ "primary_source_category": "Lost Omens",
+ "rarity": "uncommon",
+ "rarity_id": 2,
+ "release_date": "2020-01-29",
+ "resistance": {},
+ "school": "conjuration",
+ "search_markdown": "<traits>\n<trait label=\"Uncommon\" url=\"/Traits.aspx?ID=159\" />\n<trait label=\"Conjuration\" url=\"/Traits.aspx?ID=33\" />\n<trait label=\"Invested\" url=\"/Traits.aspx?ID=98\" />\n<trait label=\"Magical\" url=\"/Traits.aspx?ID=103\" />\n</traits>\n\n<additional-info>\n**Source** [Gods &amp; Magic](/Sources.aspx?ID=17) pg. 123\n\n**Price** 25 gp\n\n<row gap=\"medium\">\n \n\n**Usage** worn\n\n \n</row>\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nThis necklace strung with miniature stone throwing knives. As long as you wear it, you are never without a weapon, a crude surgical tool, or stake \u2026\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Gods & Magic"
+ ],
+ "source_raw": [
+  "Gods & Magic pg. 123"
+ ],
+ "source_category": [
+  "Lost Omens"
+ ],
+ "source_markdown": "[Gods & Magic](/Sources.aspx?ID=17) pg. 123",
+ "speed": {},
+ "spell_markdown": "",
+ "stage_markdown": "",
+ "summary": "This necklace strung with miniature stone throwing knives. As long as you wear it, you are never without a weapon, a crude surgical tool, or stake \u2026",
+ "summary_markdown": "This necklace strung with miniature stone throwing knives. As long as you wear it, you are never without a weapon, a crude surgical tool, or stake \u2026",
+ "text": "Item 2 Necklace of Knives Uncommon Conjuration Invested Magical Source Gods &amp; Magic pg. 123 Price 25 gp Usage worn Access follower of Pharasma This necklace strung with miniature stone throwing knives. As long as you wear it, you are never without a weapon, a crude surgical tool, or stake for a vampire, if necessary in following Pharasma\u2019s teachings. Activate Single Action Interact; Effect You pluck a miniature knife from the necklace, and it grows into a normal stone, steel, or wooden dagger for as long as you hold it, fading away 1 round after it leaves your hand. No matter how many knives you pull from the necklace, you never seem to deplete them. Wooden daggers from the necklace are as effective as ordinary steel daggers and can be useful to stake vampires.",
+ "trait": [
+  "Conjuration",
+  "Invested",
+  "Magical",
+  "Uncommon"
+ ],
+ "trait_group": [
+  "School",
+  "Equipment",
+  "Mechanics",
+  "Rarity"
+ ],
+ "trait_markdown": "[Conjuration](/Traits.aspx?ID=33), [Invested](/Traits.aspx?ID=98), [Magical](/Traits.aspx?ID=103), [Uncommon](/Traits.aspx?ID=159)",
+ "trait_raw": [
+  "Conjuration",
+  "Invested",
+  "Magical",
+  "Uncommon"
+ ],
+ "type": "Item",
+ "url": "/Equipment.aspx?ID=572",
+ "usage": "worn",
+ "usage_markdown": "worn",
+ "weakness": {},
+ "_fetched_at": "2026-12-04T23:54:13-08:00"
+}

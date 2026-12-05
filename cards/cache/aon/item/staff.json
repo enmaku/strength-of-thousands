@@ -1,0 +1,105 @@
+{
+ "ammunition_markdown": "",
+ "bulk": 1,
+ "bulk_raw": "1",
+ "category": "weapon",
+ "damage": "1d4 B",
+ "damage_die": 4,
+ "damage_type": [
+  "Bludgeoning"
+ ],
+ "deity": [
+  "Andoletta",
+  "Apsu",
+  "Arundhat",
+  "Barbatos",
+  "Bergelmir",
+  "Blooms of the Spreading Weald",
+  "Ceyannan",
+  "Chamiaholom",
+  "Charon",
+  "Etaris",
+  "Findeladlara",
+  "Folgrit",
+  "Isis",
+  "Kofusachi",
+  "Lorthact",
+  "Nethys",
+  "Nyarlathotep (The Crawling Chaos)",
+  "Oathos",
+  "Ptah",
+  "Rowdrosh",
+  "The Enlightened Scholar's Path",
+  "The Lost Prince",
+  "The Lost Prince",
+  "Turvu",
+  "Vapula",
+  "Wards of the Pharaoh",
+  "Yelayne"
+ ],
+ "deity_markdown": "[Andoletta](/Deities.aspx?ID=464), [Apsu](/Deities.aspx?ID=330), [Arundhat](/Deities.aspx?ID=610), [Barbatos](/Deities.aspx?ID=395), [Bergelmir](/Deities.aspx?ID=491), [Blooms of the Spreading Weald](/Deities.aspx?ID=365), [Ceyannan](/Deities.aspx?ID=535), [Chamiaholom](/Deities.aspx?ID=593), [Charon](/Deities.aspx?ID=391), [Etaris](/Deities.aspx?ID=624), [Findeladlara](/Deities.aspx?ID=461), [Folgrit](/Deities.aspx?ID=448), [Isis](/Deities.aspx?ID=517), [Kofusachi](/Deities.aspx?ID=309), [Lorthact](/Deities.aspx?ID=670), [Nethys](/Deities.aspx?ID=288), [Nyarlathotep (The Crawling Chaos)](/Deities.aspx?ID=573), [Oathos](/Deities.aspx?ID=712), [Ptah](/Deities.aspx?ID=638), [Rowdrosh](/Deities.aspx?ID=652), [The Enlightened Scholar's Path](/Deities.aspx?ID=251), [The Lost Prince](/Deities.aspx?ID=456), [The Lost Prince](/Deities.aspx?ID=750), [Turvu](/Deities.aspx?ID=720), [Vapula](/Deities.aspx?ID=532), [Wards of the Pharaoh](/Deities.aspx?ID=208), [Yelayne](/Deities.aspx?ID=630)",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "hands": "1",
+ "id": "weapon-367",
+ "item_category": "Weapons",
+ "item_subcategory": "Base Weapons",
+ "legacy_id": [
+  "weapon-12"
+ ],
+ "level": 0,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Weapon 0\"\n    pfs=\"Standard\"\n>\n[Staff](/Weapons.aspx?ID=367)\n</title>\n\n<traits>\n<trait label=\"Monk\" url=\"/Traits.aspx?ID=656\" />\n<trait label=\"Two-Hand 1d8\" url=\"/Traits.aspx?ID=198\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Tian Xia Character Guide](/Sources.aspx?ID=230) pg. 127, [Player Core](/Sources.aspx?ID=216) pg. 277\n\n**Favored Weapon** [Andoletta](/Deities.aspx?ID=464), [Apsu](/Deities.aspx?ID=330), [Arundhat](/Deities.aspx?ID=610), [Barbatos](/Deities.aspx?ID=395), [Bergelmir](/Deities.aspx?ID=491), [Blooms of the Spreading Weald](/Deities.aspx?ID=365), [Ceyannan](/Deities.aspx?ID=535), [Chamiaholom](/Deities.aspx?ID=593), [Charon](/Deities.aspx?ID=391), [Etaris](/Deities.aspx?ID=624), [Findeladlara](/Deities.aspx?ID=461), [Folgrit](/Deities.aspx?ID=448), [Isis](/Deities.aspx?ID=517), [Kofusachi](/Deities.aspx?ID=309), [Lorthact](/Deities.aspx?ID=670), [Nethys](/Deities.aspx?ID=288), [Nyarlathotep (The Crawling Chaos)](/Deities.aspx?ID=573), [Oathos](/Deities.aspx?ID=712), [Ptah](/Deities.aspx?ID=638), [Rowdrosh](/Deities.aspx?ID=652), [The Enlightened Scholar's Path](/Deities.aspx?ID=251), [The Lost Prince](/Deities.aspx?ID=456), [The Lost Prince](/Deities.aspx?ID=750), [Turvu](/Deities.aspx?ID=720), [Vapula](/Deities.aspx?ID=532), [Wards of the Pharaoh](/Deities.aspx?ID=208), [Yelayne](/Deities.aspx?ID=630)\n\n<row gap=\"medium\">\n**Price** \u2014\n\n**Damage** 1d4 B\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n</row>\n\n<row gap=\"medium\">\n**Type** Melee\n\n**Category** Simple\n\n**Group** [Club](/WeaponGroups.aspx?ID=5)\n</row>\n\n</column>\n\n---\n\nThis long piece of wood can aid in walking and deliver a mighty blow.\n\n<title level=\"2\">Critical Specialization Effects</title>\n\n**Source** [Core Rulebook](/Sources.aspx?ID=1) pg. 283\n\nCertain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon.\n\n[Click here for the full rules on Critical Specialization Effects](/Rules.aspx?ID=235).\n\n<document level=\"2\" id=\"weapon-group-5\" />\n\n<title level=\"2\">Specific Magic Weapons</title>\n[Purgatory Emissary's Staff](/Equipment.aspx?ID=4096), [Twining Staff](/Equipment.aspx?ID=2874)",
+ "name": "Staff",
+ "pfs": "Standard",
+ "price": 0,
+ "primary_source": "Tian Xia Character Guide",
+ "primary_source_raw": "Tian Xia Character Guide pg. 127",
+ "primary_source_category": "Lost Omens",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2024-08-28",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Monk\" url=\"/Traits.aspx?ID=656\" />\n<trait label=\"Two-Hand 1d8\" url=\"/Traits.aspx?ID=198\" />\n</traits>\n\n<additional-info>\n**Source** [Tian Xia Character Guide](/Sources.aspx?ID=230) pg. 127, [Player Core](/Sources.aspx?ID=216) pg. 277\n\n<row gap=\"medium\">\n**Price** \n\n**Damage** 1d4 B\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n \n\n \n</row>\n\n \n\n<row gap=\"medium\">\n**Category** Simple\n\n**Group** [Club](/WeaponGroups.aspx?ID=5)\n</row>\n</additional-info>\n\n---\n\n<summary>\nThis long piece of wood can aid in walking and deliver a mighty blow.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Tian Xia Character Guide",
+  "Player Core"
+ ],
+ "source_raw": [
+  "Tian Xia Character Guide pg. 127",
+  "Player Core pg. 277"
+ ],
+ "source_category": [
+  "Lost Omens",
+  "Rulebooks"
+ ],
+ "source_markdown": "[Tian Xia Character Guide](/Sources.aspx?ID=230) pg. 127, [Player Core](/Sources.aspx?ID=216) pg. 277",
+ "speed": {},
+ "sub_document_id": [
+  "weapon-group-5"
+ ],
+ "summary": "This long piece of wood can aid in walking and deliver a mighty blow.",
+ "summary_markdown": "This long piece of wood can aid in walking and deliver a mighty blow.",
+ "text": "Weapon 0 Staff Monk Two-Hand 1d8 Source Tian Xia Character Guide pg. 127, Player Core pg. 277 Favored Weapon Andoletta, Apsu, Arundhat, Barbatos, Bergelmir, Blooms of the Spreading Weald, Ceyannan, Chamiaholom, Charon, Etaris, Findeladlara, Folgrit, Isis, Kofusachi, Lorthact, Nethys, Nyarlathotep (The Crawling Chaos), Oathos, Ptah, Rowdrosh, The Enlightened Scholar's Path, The Lost Prince, The Lost Prince, Turvu, Vapula, Wards of the Pharaoh, Yelayne Price \u2014 Damage 1d4 B Bulk 1 Hands 1 Type Melee Category Simple Group Club This long piece of wood can aid in walking and deliver a mighty blow. Critical Specialization Effects Source Core Rulebook pg. 283 Certain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon. Click here for the full rules on Critical Specialization Effects. Weapon Critical Specialization Club Source Player Core pg. 283 You knock the target away from you up to 10 feet (you choose the distance). This is forced movement. Specific Magic Weapons Purgatory Emissary's Staff, Twining Staff",
+ "trait": [
+  "Monk",
+  "Two-Hand"
+ ],
+ "trait_group": [
+  "Class",
+  "Weapon"
+ ],
+ "trait_markdown": "[Monk](/Traits.aspx?ID=656), [Two-Hand 1d8](/Traits.aspx?ID=198)",
+ "trait_raw": [
+  "Monk",
+  "Two-Hand 1d8"
+ ],
+ "type": "Item",
+ "url": "/Weapons.aspx?ID=367",
+ "weakness": {},
+ "weapon_category": "Simple",
+ "weapon_group": "Club",
+ "weapon_group_markdown": "[Club](/WeaponGroups.aspx?ID=5)",
+ "weapon_type": "Melee",
+ "_fetched_at": "2026-12-04T23:54:15-08:00"
+}

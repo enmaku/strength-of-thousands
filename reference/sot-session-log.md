@@ -20,7 +20,7 @@ Living campaign bookmark for writing the next **Sessions** GM prep lesson. Updat
 | **Party** | Five — Cy'An, Lithrei, Solanum, Taraan, Yggostrus. **Anya has left the campaign** (Julia dropped out); she is `"active": false` in `heroes/index.json` |
 | **Calendar** | After the first Study block (the book’s “first few months” of class, from Arodus 4721). Three teacher errands have now run, so the next Study is due (S10). Zuma's tattoos fade at that Study |
 | **Last played** | Session 8 (stump finished and turned in to Ot; Monochrome Murmurs complete; Bug Problems pulled forward and played up to the specimen hand-in; Yggostrus absent) |
-| **Next prep** | Session 9 — the specimens go back to Koride (Yggostrus's warm Koride contact lands in that debrief), Lithrei's research reframe. No prep lesson yet |
+| **Next prep** | Session 9 — the specimens go back to Koride (Yggostrus's warm Koride contact lands in that debrief), Lithrei's research reframe, then the **Starday Tournament** (moved up from S12 by table decision). Upkeep (loot, beads, shopping) first. Prep: `lessons/0022-session-9-prep.html` |
 
 ## Perquisite checklist (Book 1 Ch 1)
 
@@ -279,8 +279,8 @@ Derived from Sessions 1–5 + book density:
 | Session 6 (**done**) | Entire session was academia downtime: first Study, then all four classmate favors (Surprise, Rules Mastery, Lofty Leap, Lost Chicken). Cricket theft became a trade with Koride. No teacher errand opened. |
 | Session 7 (**done, partial**) | Ot's reading list and the stump library. Two fights (scrits, then silverfish) and rooms B2–B6 searched; the errand is not turned in. Only Solanum's player beat landed. |
 | Session 8 (**done, long**) | Stump finished and turned in, all of Monochrome Murmurs, and Bug Problems pulled forward through all three sites. Yggostrus absent. Cy'An, Solanum (×2), Taraan and Lithrei player beats landed. |
-| **Session 9 (next)** | Specimens back to Koride (Yggostrus's warm contact), Lithrei's research reframe, Yggostrus's augury. A short errand: expect the table to reach into downtime or Spire Dorm life. |
-| Session 10 (forecast) | **Study** (Solanum's Tempest-Sun clear, with the cohort's help as an edge); Zuma's hint to Lithrei, then Ahassunu's slip; Lesedi; Taraan's Ird aside. Tattoos fade. |
+| **Session 9 (next)** | Upkeep first. Specimens back to Koride (Yggostrus's warm contact, Lithrei's reframe), then the **Starday Tournament**: Bouts 1–2 expected, the Severe final a stretch. Table call: the hand-in runs short and the night has room. |
+| Session 10 (forecast) | Starday final if it spilled over, then **Study** (Solanum's Tempest-Sun clear, with the cohort's help as an edge); Zuma's hint to Lithrei, then Ahassunu's slip; Lesedi; Taraan's Ird aside. Tattoos fade. |
 
 ### Chapter 2 order
 
@@ -293,9 +293,9 @@ Table decision after Session 6. Four teacher errands from *Kindled Magic* “Mee
 | 2 | **Monochrome Murmurs** (Teacher Zuma) — tattoo ritual | S8 (played) |
 | 4 | **Bug Problems** (Koride) — the three sites | S8 (played, pulled forward by the table) |
 | 4b | **Bug Problems** — the specimens back to Koride | S9 |
+| 5 | **Starday Tournament** (Teacher Ayuwari) — moved up from S12 | S9 (final may spill to S10) |
 | 3 | **Study** downtime | S10 |
-| — | *(open — Bug Problems' old night)* | S11 |
-| 5 | **Starday Tournament** (Teacher Ayuwari) | S12 |
+| — | *(open)* | S11–S12 |
 | 6 | **Study** downtime | S13 |
 | 7 | **First Masking** | S14 |
 

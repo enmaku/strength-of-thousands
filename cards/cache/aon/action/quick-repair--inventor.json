@@ -1,0 +1,62 @@
+{
+ "category": "feat",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "feat": [
+  "Quick Repair"
+ ],
+ "feat_markdown": "Quick Repair",
+ "id": "feat-5198",
+ "legacy_id": [
+  "feat-827"
+ ],
+ "level": 1,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Feat 1\"\n    pfs=\"Standard\"\n>\n[Quick Repair](/Feats.aspx?ID=5198) <actions string=\"\" />\n</title>\n\n<traits>\n<trait label=\"General\" url=\"/Traits.aspx?ID=78\" />\n<trait label=\"Skill\" url=\"/Traits.aspx?ID=144\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 260\n\n**Prerequisites**\nTrained in [Crafting](/Skills.aspx?ID=4)\n\n</column>\n\n---\n\nFor you, the [Repair](/Actions.aspx?ID=2384) activity loses the exploration trait and takes 1 minute instead of 10 minutes. If you're a master in Crafting, it takes 3 actions. If you're legendary, it takes 1 action.\n\n<title level=\"2\">Quick Repair leads to...</title>\n[Adventurous Outfitter](/Feats.aspx?ID=8980)",
+ "name": "Quick Repair",
+ "pfs": "Standard",
+ "prerequisite": "Trained in Crafting",
+ "prerequisite_markdown": "Trained in [Crafting](/Skills.aspx?ID=4)",
+ "primary_source": "Player Core",
+ "primary_source_raw": "Player Core pg. 260",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2023-11-15",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"General\" url=\"/Traits.aspx?ID=78\" />\n<trait label=\"Skill\" url=\"/Traits.aspx?ID=144\" />\n</traits>\n\n<additional-info>\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 260\n\n**Prerequisites**\nTrained in [Crafting](/Skills.aspx?ID=4)\n\n</additional-info>\n\n---\n\n<summary>\nRepair items quickly\n</summary>",
+ "skill": [
+  "Crafting",
+  "Crafting"
+ ],
+ "skill_mod": {},
+ "source": [
+  "Player Core"
+ ],
+ "source_raw": [
+  "Player Core pg. 260"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core](/Sources.aspx?ID=216) pg. 260",
+ "speed": {},
+ "summary": "Repair items quickly",
+ "summary_markdown": "Repair items quickly",
+ "text": "Feat 1 Quick Repair General Skill Source Player Core pg. 260 Prerequisites Trained in Crafting For you, the Repair activity loses the exploration trait and takes 1 minute instead of 10 minutes. If you're a master in Crafting, it takes 3 actions. If you're legendary, it takes 1 action. Quick Repair leads to... Adventurous Outfitter",
+ "trait": [
+  "General",
+  "Skill"
+ ],
+ "trait_group": [
+  "Feat"
+ ],
+ "trait_markdown": "[General](/Traits.aspx?ID=78), [Skill](/Traits.aspx?ID=144)",
+ "trait_raw": [
+  "General",
+  "Skill"
+ ],
+ "type": "Feat",
+ "url": "/Feats.aspx?ID=5198",
+ "weakness": {},
+ "_fetched_at": "2026-12-04T23:54:13-08:00"
+}

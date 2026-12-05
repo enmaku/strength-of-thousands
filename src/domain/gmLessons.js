@@ -9,6 +9,11 @@ export function getGmLessonSections() {
       label: 'Sessions',
       lessons: [
         {
+          title: 'Session 9 Prep',
+          caption: 'GM prep · upkeep, Koride hand-in, Starday Tournament',
+          href: `${pagesBase}/lessons/0022-session-9-prep.html`,
+        },
+        {
           title: 'Session 8 Prep',
           caption: 'GM prep · stump back half, Ot, Zuma',
           href: `${pagesBase}/lessons/0021-session-8-prep.html`,

@@ -1,0 +1,58 @@
+{
+ "actions": "Single Action",
+ "actions_number": 2,
+ "category": "feat",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "feat": [
+  "Magus's Analysis"
+ ],
+ "feat_markdown": "Magus's Analysis",
+ "id": "feat-9045",
+ "legacy_id": [
+  "feat-2847"
+ ],
+ "level": 1,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Feat 1\"\n    pfs=\"Standard\"\n>\n[Magus's Analysis](/Feats.aspx?ID=9045) <actions string=\"Single Action\" />\n</title>\n\n<traits>\n<trait label=\"Magus\" url=\"/Traits.aspx?ID=953\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Impossible Magic](/Sources.aspx?ID=355) pg. 17\n\n**Prerequisites**\n[Spellstrike](/Actions.aspx?ID=4260)\n\n</column>\n\n---\n\nYou make an assessment informed by your knowledge of how a creature fights. Attempt a check to [Recall Knowledge](/Actions.aspx?ID=2367) about a creature, then recharge your Spellstrike. You gain a +1 circumstance bonus to your check if you previously hit the creature with a [Strike](/Actions.aspx?ID=1167) this turn. The subject of your check is temporarily immune to Magus\u2019s Analysis for 1 day.",
+ "name": "Magus's Analysis",
+ "pfs": "Standard",
+ "prerequisite": "Spellstrike",
+ "prerequisite_markdown": "[Spellstrike](/Actions.aspx?ID=4260)",
+ "primary_source": "Impossible Magic",
+ "primary_source_raw": "Impossible Magic pg. 17",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2026-07-30",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Magus\" url=\"/Traits.aspx?ID=953\" />\n</traits>\n\n<additional-info>\n**Source** [Impossible Magic](/Sources.aspx?ID=355) pg. 17\n\n**Prerequisites**\n[Spellstrike](/Actions.aspx?ID=4260)\n\n</additional-info>\n\n---\n\n<summary>\nYou make an assessment informed by your knowledge of how a creature fights.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Impossible Magic"
+ ],
+ "source_raw": [
+  "Impossible Magic pg. 17"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Impossible Magic](/Sources.aspx?ID=355) pg. 17",
+ "speed": {},
+ "summary": "You make an assessment informed by your knowledge of how a creature fights.",
+ "summary_markdown": "You make an assessment informed by your knowledge of how a creature fights.",
+ "text": "Feat 1 Magus's Analysis Single Action Magus Source Impossible Magic pg. 17 Prerequisites Spellstrike You make an assessment informed by your knowledge of how a creature fights. Attempt a check to Recall Knowledge about a creature, then recharge your Spellstrike. You gain a +1 circumstance bonus to your check if you previously hit the creature with a Strike this turn. The subject of your check is temporarily immune to Magus\u2019s Analysis for 1 day.",
+ "trait": [
+  "Magus"
+ ],
+ "trait_group": [
+  "Class"
+ ],
+ "trait_markdown": "[Magus](/Traits.aspx?ID=953)",
+ "trait_raw": [
+  "Magus"
+ ],
+ "type": "Feat",
+ "url": "/Feats.aspx?ID=9045",
+ "weakness": {},
+ "_fetched_at": "2026-12-04T23:54:16-08:00"
+}

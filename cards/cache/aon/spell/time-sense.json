@@ -1,0 +1,72 @@
+{
+ "actions": "Single Action",
+ "actions_number": 2,
+ "bloodline_markdown": "",
+ "category": "spell",
+ "domain_markdown": "",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "heighten_group": [
+  "1st rank"
+ ],
+ "heighten_level": [
+  1
+ ],
+ "id": "spell-2611",
+ "legacy_id": [
+  "spell-1193"
+ ],
+ "level": 1,
+ "markdown": "<title level=\"1\" right=\"Cantrip 1\" pfs=\"Standard\">\n[Time Sense](/Spells.aspx?ID=2611)\n<actions string=\"Single Action\" />\n</title>\n\n<traits>\n<trait label=\"Cantrip\" url=\"/Traits.aspx?ID=550\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Dark Archive (Remastered)](/Sources.aspx?ID=293) pg. 183\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Occult](/SpellLists.aspx?Tradition=3)\n\n**Mystery**\n[Time](/Mysteries.aspx?ID=23)\n\n<row gap=\"medium\">\n\n \n\n</row>\n\n<row gap=\"medium\">\n\n</row>\n\n<row gap=\"medium\">\n\n</row>\n\n</column>\n\n---\n\nWhen you Cast the Spell, you gain a perfect sense of time. You can learn exactly what time it is, down to the second. You can instead choose to gain a perfect sense of the calendar if you have knowledge in that area\u2014if you're trained in Nature, you can learn exactly how long it is until sunrise and how many days until the next solstice. If you're trained in Astronomy Lore, you can learn precisely when any known predictable astronomical conjunction will begin and end, and so on.\n\n You can gain a +1 status bonus to one attack roll, Perception check, saving throw, or skill check you take on the same turn you cast _time sense_ that requires extremely precise timing. If you choose to gain this bonus, you can't gain it again for 1 hour.",
+ "mystery": [
+  "Time"
+ ],
+ "mystery_markdown": "[Time](/Mysteries.aspx?ID=23)",
+ "name": "Time Sense",
+ "pfs": "Standard",
+ "primary_source": "Dark Archive (Remastered)",
+ "primary_source_raw": "Dark Archive (Remastered) pg. 183",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2026-02-04",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Cantrip\" url=\"/Traits.aspx?ID=550\" />\n<trait label=\"Concentrate\" url=\"/Traits.aspx?ID=561\" />\n</traits>\n\n<additional-info>\n**Source** [Dark Archive (Remastered)](/Sources.aspx?ID=293) pg. 183\n\n**Traditions**\n[Arcane](/SpellLists.aspx?Tradition=1), [Occult](/SpellLists.aspx?Tradition=3)\n\n**Mystery**\n[Time](/Mysteries.aspx?ID=23)\n\n<row gap=\"medium\">\n\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n \n\n \n\n \n</row>\n\n<row gap=\"medium\">\n\n \n</row>\n</additional-info>\n\n---\n\n<summary>\nWhen you Cast the Spell, you gain a perfect sense of time.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Dark Archive (Remastered)"
+ ],
+ "source_raw": [
+  "Dark Archive (Remastered) pg. 183"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Dark Archive (Remastered)](/Sources.aspx?ID=293) pg. 183",
+ "speed": {},
+ "spell_type": "Cantrip",
+ "summary": "When you Cast the Spell, you gain a perfect sense of time.",
+ "summary_markdown": "When you Cast the Spell, you gain a perfect sense of time.",
+ "text": "Cantrip 1 Time Sense Single Action Cantrip Concentrate Source Dark Archive (Remastered) pg. 183 Traditions Arcane, Occult Mystery Time When you Cast the Spell, you gain a perfect sense of time. You can learn exactly what time it is, down to the second. You can instead choose to gain a perfect sense of the calendar if you have knowledge in that area\u2014if you're trained in Nature, you can learn exactly how long it is until sunrise and how many days until the next solstice. If you're trained in Astronomy Lore, you can learn precisely when any known predictable astronomical conjunction will begin and end, and so on. You can gain a +1 status bonus to one attack roll, Perception check, saving throw, or skill check you take on the same turn you cast time sense that requires extremely precise timing. If you choose to gain this bonus, you can't gain it again for 1 hour.",
+ "tradition": [
+  "Arcane",
+  "Occult"
+ ],
+ "tradition_markdown": "[Arcane](/SpellLists.aspx?Tradition=1), [Occult](/SpellLists.aspx?Tradition=3)",
+ "trait": [
+  "Cantrip",
+  "Concentrate"
+ ],
+ "trait_group": [
+  "Mechanics"
+ ],
+ "trait_markdown": "[Cantrip](/Traits.aspx?ID=550), [Concentrate](/Traits.aspx?ID=561)",
+ "trait_raw": [
+  "Cantrip",
+  "Concentrate"
+ ],
+ "type": "Spell",
+ "url": "/Spells.aspx?ID=2611",
+ "weakness": {},
+ "_fetched_at": "2026-12-04T23:54:14-08:00"
+}
