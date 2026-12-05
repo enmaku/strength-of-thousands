@@ -7,7 +7,7 @@
     "name": "Solanum Calabash",
     "class": "Magus",
     "dualClass": null,
-    "level": 1,
+    "level": 2,
     "xp": 0,
     "ancestry": "Leshy",
     "heritage": "Fruit Leshy",
@@ -93,7 +93,7 @@
       "crafting": 0,
       "deception": 0,
       "diplomacy": 0,
-      "intimidation": 0,
+      "intimidation": 2,
       "medicine": 0,
       "nature": 2,
       "occultism": 2,
@@ -131,9 +131,28 @@
         "Leshy Feat 1",
         "standardChoice",
         null
+      ],
+      [
+        "Skill Training",
+        "Intimidation",
+        "Skill Feat",
+        2,
+        "Skill Feat 2",
+        "standardChoice",
+        null
+      ],
+      [
+        "Magus's Analysis",
+        null,
+        "Class Feat",
+        2,
+        "Magus Feat 2",
+        "standardChoice",
+        null
       ]
     ],
     "specials": [
+      "Magus Spellcasting",
       "Spellstrike",
       "Spellstrike Specifics",
       "Arcane Cascade",
@@ -166,17 +185,17 @@
     },
     "weapons": [
       {
-        "name": "Bo Staff",
+        "name": "Staff",
         "qty": 1,
-        "prof": "martial",
+        "prof": "simple",
         "die": "d8",
         "pot": 0,
         "str": "",
         "mat": null,
-        "display": "Bo Staff",
+        "display": "Staff (2h)",
         "runes": [],
         "damageType": "B",
-        "attack": 7,
+        "attack": 8,
         "damageBonus": 4,
         "extraDamage": [],
         "increasedDice": false,
@@ -187,7 +206,7 @@
     "money": {
       "cp": 0,
       "sp": 7,
-      "gp": 9,
+      "gp": 49,
       "pp": 0
     },
     "armor": [
@@ -214,8 +233,8 @@
         "focusPoints": 0,
         "innate": false,
         "perDay": [
-          5,
-          1,
+          6,
+          2,
           0,
           0,
           0,
@@ -230,11 +249,15 @@
           {
             "spellLevel": 0,
             "list": [
-              "Approximate",
               "Healing Plaster",
               "Bramble Bush",
+              "Take Root",
               "Telekinetic Hand",
-              "Take Root"
+              "Gouging Claw",
+              "Time Sense",
+              "Tangle Vine",
+              "Electric Arc",
+              "Approximate"
             ]
           },
           {
@@ -242,7 +265,11 @@
             "list": [
               "Befuddle",
               "Endure",
-              "Flourishing Flora"
+              "Flourishing Flora",
+              "Grim Tendrils",
+              "Force Barrage",
+              "Admonishing Ray",
+              "Acidic Burst"
             ]
           }
         ],
@@ -252,15 +279,17 @@
             "list": [
               "Approximate",
               "Tangle Vine",
-              "Healing Plaster",
+              "Electric Arc",
               "Bramble Bush",
+              "Gouging Claw",
               "Time Sense"
             ]
           },
           {
             "spellLevel": 1,
             "list": [
-              "Flourishing Flora"
+              "Admonishing Ray",
+              "Acidic Burst"
             ]
           }
         ],
@@ -283,10 +312,10 @@
     },
     "formula": [],
     "acTotal": {
-      "acProfBonus": 3,
+      "acProfBonus": 4,
       "acAbilityBonus": 1,
       "acItemBonus": 1,
-      "acTotal": 15,
+      "acTotal": 16,
       "shieldBonus": null
     },
     "pets": [],

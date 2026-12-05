@@ -7,26 +7,34 @@
     "name": "Cy’An Copperbottom",
     "class": "Inventor",
     "dualClass": null,
-    "level": 1,
+    "level": 2,
     "xp": 0,
     "ancestry": "Goblin",
     "heritage": "Irongut Goblin",
     "background": "Cook",
     "alignment": "N",
     "gender": "Not set",
-    "age": "Not set",
+    "age": "25",
     "deity": "Not set",
     "size": 1,
     "sizeName": "Small",
     "keyability": "int",
     "languages": [
-      "None selected"
+      "Common",
+      "Goblin",
+      "Orcish"
     ],
     "rituals": [
       "Bonding Meal"
     ],
     "resistances": [],
-    "inventorMods": [],
+    "inventorMods": [
+      {
+        "ref": "Initial Modification",
+        "selection": "Projectile Launcher",
+        "level": 1
+      }
+    ],
     "abilities": {
       "str": 16,
       "dex": 12,
@@ -128,17 +136,20 @@
         1
       ],
       [
-        "Wizard Dedication",
-        null,
-        "Awarded Feat",
-        1
-      ],
-      [
         "Irongut Goblin",
         null,
         "Heritage",
         1,
         "Heritage Feat",
+        "standardChoice",
+        null
+      ],
+      [
+        "Additional Lore",
+        null,
+        "General Feat",
+        1,
+        "90755fd7-eacc-433b-92f4-c37ce2e9c61d",
         "standardChoice",
         null
       ],
@@ -159,6 +170,33 @@
         "Goblin Feat 1",
         "standardChoice",
         null
+      ],
+      [
+        "Quick Repair",
+        null,
+        "Skill Feat",
+        2,
+        "Skill Feat 2",
+        "standardChoice",
+        null
+      ],
+      [
+        "Reverse Engineer",
+        null,
+        "Class Feat",
+        2,
+        "Inventor Feat 2",
+        "standardChoice",
+        null
+      ],
+      [
+        "Wizard Dedication",
+        null,
+        "Archetype Feat",
+        2,
+        "Free Archetype 2",
+        "standardChoice",
+        null
       ]
     ],
     "specials": [
@@ -174,12 +212,26 @@
       [
         "Cooking",
         2
+      ],
+      [
+        "Academia",
+        2
       ]
     ],
     "equipmentContainers": {},
     "equipment": [
       [
         "Artisan's Toolkit",
+        1,
+        "Invested"
+      ],
+      [
+        "Necklace of Knives",
+        1,
+        "Invested"
+      ],
+      [
+        "Bracers of Missile Deflection",
         1,
         "Invested"
       ]
@@ -196,13 +248,33 @@
         "qty": 1,
         "prof": "simple",
         "die": "d4",
+        "pot": 1,
+        "str": "",
+        "mat": null,
+        "display": "+1 Authorized Dagger",
+        "runes": [
+          "Authorized"
+        ],
+        "damageType": "P",
+        "attack": 8,
+        "damageBonus": 3,
+        "extraDamage": [],
+        "increasedDice": false,
+        "isInventor": false,
+        "grade": ""
+      },
+      {
+        "name": "Dagger",
+        "qty": 1,
+        "prof": "simple",
+        "die": "d4",
         "pot": 0,
         "str": "",
         "mat": null,
         "display": "Dagger",
         "runes": [],
         "damageType": "P",
-        "attack": 6,
+        "attack": 7,
         "damageBonus": 3,
         "extraDamage": [],
         "increasedDice": false,
@@ -213,7 +285,7 @@
     "money": {
       "cp": 0,
       "sp": 0,
-      "gp": 15,
+      "gp": 103,
       "pp": 0
     },
     "armor": [
@@ -221,12 +293,28 @@
         "name": "Armored Coat",
         "qty": 1,
         "prof": "light",
+        "pot": 1,
+        "res": "",
+        "mat": null,
+        "display": "+1 Slick Armored Coat",
+        "worn": true,
+        "runes": [
+          "Slick"
+        ],
+        "grade": ""
+      },
+      {
+        "name": "Caster's Targe",
+        "qty": 1,
+        "prof": "shield",
         "pot": 0,
         "res": "",
         "mat": null,
-        "display": "Armored Coat",
+        "display": "",
         "worn": true,
-        "runes": [],
+        "runes": [
+          "Reinforcing (Minor)"
+        ],
         "grade": ""
       }
     ],
@@ -240,7 +328,7 @@
         "focusPoints": 0,
         "innate": false,
         "perDay": [
-          2,
+          3,
           0,
           0,
           0,
@@ -256,7 +344,8 @@
           {
             "spellLevel": 0,
             "list": [
-              "Prestidigitation"
+              "Prestidigitation",
+              "Guidance"
             ]
           }
         ],
@@ -265,7 +354,8 @@
             "spellLevel": 0,
             "list": [
               "Prestidigitation",
-              "Eat Fire"
+              "Eat Fire",
+              "Guidance"
             ]
           }
         ],
@@ -276,11 +366,11 @@
     "focus": {},
     "formula": [],
     "acTotal": {
-      "acProfBonus": 3,
+      "acProfBonus": 4,
       "acAbilityBonus": 1,
-      "acItemBonus": 2,
-      "acTotal": 16,
-      "shieldBonus": null
+      "acItemBonus": 3,
+      "acTotal": 18,
+      "shieldBonus": "1"
     },
     "pets": [],
     "familiars": []
