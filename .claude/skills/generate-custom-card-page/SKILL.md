@@ -24,6 +24,7 @@ python3 -I cards/generate_custom_cards.py [--hero <hero as typed>] [--no-tabs] "
 - **GM cards** (`cards/gm_book*.py`) are found by title, full name or slug ("Teacher Ot", "Takulu Ot" and "takulu-ot" are the same card). `combat:`, `npc:` or `campaign:` names the tab; `gm:` searches all three. An unprefixed name that matches a GM card is that card (the script prints `<name>: GM <tab> (<book>)`) unless an AoN spell, item or action of the same name is cached, in which case it exits with the options. When later books repeat a name, it asks for the book too: `gm:book1:Takulu Ot` (or `npc:book1:Takulu Ot`). GM cards never need AoN or summaries.
 - `x2` after a name prints two copies (both sides).
 - `{note}` after a name adds the note as the card's last paragraph, for an adventure's own version of an item, e.g. `item:Potion of Leaping {Chizire's brew: whoever drinks it is sickened 1 and can't recover from it while the potion is in effect.}`. Commas inside the braces are fine. The noted card gets its own id, so the plain item's card and cached summary are untouched. Notes are for player cards; GM cards are edited in `cards/gm_book*.py`.
+- An item with a **named activation** (Dancing Scarf's "Activate—Swirling Scarf", Bracelet of Dashing's "Jangling Dash") also gets an Action card for that activation, placed right after the item with the same number of copies; the script prints `<item>: + action card <name>`. Unnamed "Activate" entries stay on the item card only. Hero action decks (`/generate-cards`) pick up their items' named activations the same way.
 - `Scroll of <spell>` and `Wand of <spell>` (optionally `(Rank N)`) are built from the spell's own text, since AoN has no item per spell. Without a rank they use the spell's base rank.
 - `--session N` is for session loot (see `.cursor/rules/gm-prep-loot-cards.mdc`). Every entry is treated as an item, and the cards are split by the Consumable trait into `cards/session-N/Session N - Items.pdf` and `Session N - Consumables.pdf`, each with its own back pages. A re-run replaces that session's files.
 - `--no-tabs` replaces every card's tab with a plain top edge, front and back, for player handouts that shouldn't stick up in a deck box. Use it only when the user asks for tabless or handout copies. Whole GM tabs can also be printed tabless with `python3 -I cards/generate_gm_cards.py --no-tabs campaign`.
@@ -41,7 +42,7 @@ Same as `/generate-cards`. Cards whose text will not fit a front need a summary.
 
 ## Report
 
-Per card, say which slot it landed in (the script prints the map) so the user can match replacements to the cards they are replacing, and say which deck any unprefixed name resolved to. List `MISSING` names (not on AoN under that name) and any passive entry that was expanded into the action it grants. Give the PDFs written.
+Per card, say which slot it landed in (including action cards added for item activations) (the script prints the map) so the user can match replacements to the cards they are replacing, and say which deck any unprefixed name resolved to. List `MISSING` names (not on AoN under that name) and any passive entry that was expanded into the action it grants. Give the PDFs written.
 
 ## Output
 

@@ -27,6 +27,10 @@ With --session N (session loot for GM prep): every entry is an item, and the car
 into cards/session-N/Session N - Items.pdf and Session N - Consumables.pdf, each with its own back pages, because
 the two are printed differently. A re-run replaces that session's files. "Scroll of <spell>" and "Wand of <spell>"
 (optionally "(Rank N)") are built from the spell, since AoN has no item per spell.
+
+An item with a named activation ("Activate—Swirling Scarf" on the Dancing Scarf) also gets an Action card for it,
+placed right after the item (with the same number of copies, and in the item's group under --session). Unnamed
+activations stay on the item card only.
 """
 import argparse
 import datetime
@@ -330,6 +334,12 @@ def main():
                 card = with_note(card, note)
             card = canon.setdefault((deck, card["id"]), card)
             placed += [(deck, card)] * copies
+        if deck == "items":  # an item's named activations (Dancing Scarf -> Swirling Scarf) print as action cards after it
+            acts, _, _, _ = g.collect_cards(None, "actions", entries=["act:" + name], explicit=True, fetch=lookup)
+            for card in acts:
+                print(f"{name}: + action card {card['title']}")
+                card = canon.setdefault(("actions", card["id"]), card)
+                placed += [("actions", card)] * copies
     for ref in missing:
         print("MISSING", ref)
     if passive:
@@ -363,8 +373,11 @@ def main():
         # Items and consumables print differently, so each gets its own document (both on the Item template).
         out = g.CARDS / f"session-{opts.session}"
         is_consumable = lambda card: "consumable" in {t.strip().lower() for t in card["footer"].split(",")}
-        groups = {"Consumables": [pc for pc in placed if is_consumable(pc[1])],
-                  "Items": [pc for pc in placed if not is_consumable(pc[1])]}
+        groups, label = {"Consumables": [], "Items": []}, "Items"
+        for deck, card in placed:
+            if deck == "items":  # an item's action cards follow it, so they go where the item goes
+                label = "Consumables" if is_consumable(card) else "Items"
+            groups[label].append((deck, card))
         for label, group in groups.items():
             name = f"Session {opts.session} - {label}"
             if not group:  # nothing of this kind this session: clear out an earlier run's pages

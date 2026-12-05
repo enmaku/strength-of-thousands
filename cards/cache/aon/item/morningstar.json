@@ -1,0 +1,81 @@
+{
+ "ammunition_markdown": "",
+ "bulk": 1,
+ "bulk_raw": "1",
+ "category": "weapon",
+ "damage": "1d6 B",
+ "damage_die": 6,
+ "damage_type": [
+  "Bludgeoning",
+  "Piercing"
+ ],
+ "deity": [
+  "Ayrzul",
+  "Milani",
+  "Pavnuri",
+  "Reshmit of the Heavy Voice",
+  "Talons of the Godclaw",
+  "The Godclaw",
+  "Tlehar"
+ ],
+ "deity_markdown": "[Ayrzul](/Deities.aspx?ID=687), [Milani](/Deities.aspx?ID=352), [Pavnuri](/Deities.aspx?ID=420), [Reshmit of the Heavy Voice](/Deities.aspx?ID=662), [Talons of the Godclaw](/Deities.aspx?ID=383), [The Godclaw](/Deities.aspx?ID=198), [Tlehar](/Deities.aspx?ID=681)",
+ "exclude_from_search": false,
+ "is_standard_ancestry_feat": false,
+ "hands": "1",
+ "id": "weapon-363",
+ "item_category": "Weapons",
+ "item_subcategory": "Base Weapons",
+ "legacy_id": [
+  "weapon-8"
+ ],
+ "level": 0,
+ "markdown": "<title\n    level=\"1\"\n    right=\"Weapon 0\"\n    pfs=\"Standard\"\n>\n[Morningstar](/Weapons.aspx?ID=363)\n</title>\n\n<traits>\n<trait label=\"Versatile P\" url=\"/Traits.aspx?ID=200\" />\n</traits>\n\n<column gap=\"tiny\">\n\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 277\n\n**Favored Weapon** [Ayrzul](/Deities.aspx?ID=687), [Milani](/Deities.aspx?ID=352), [Pavnuri](/Deities.aspx?ID=420), [Reshmit of the Heavy Voice](/Deities.aspx?ID=662), [Talons of the Godclaw](/Deities.aspx?ID=383), [The Godclaw](/Deities.aspx?ID=198), [Tlehar](/Deities.aspx?ID=681)\n\n<row gap=\"medium\">\n**Price** 1 gp\n\n**Damage** 1d6 B\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n</row>\n\n<row gap=\"medium\">\n**Type** Melee\n\n**Category** Simple\n\n**Group** [Club](/WeaponGroups.aspx?ID=5)\n</row>\n\n</column>\n\n---\n\nThis weapon has a short shaft ending in a metal ball studded with spikes.\n\n<title level=\"2\">Critical Specialization Effects</title>\n\n**Source** [Core Rulebook](/Sources.aspx?ID=1) pg. 283\n\nCertain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon.\n\n[Click here for the full rules on Critical Specialization Effects](/Rules.aspx?ID=235).\n\n<document level=\"2\" id=\"weapon-group-5\" />\n\n<title level=\"2\">Specific Magic Weapons</title>\n[Belkzen Deadsmasher](/Equipment.aspx?ID=3837), [Boughshatter](/Equipment.aspx?ID=3627), [Freedom's Flame](/Equipment.aspx?ID=3509), [Thorn Brush](/Equipment.aspx?ID=3639), [Vampire-Fang Morningstar](/Equipment.aspx?ID=4421)",
+ "name": "Morningstar",
+ "pfs": "Standard",
+ "price": 100,
+ "price_raw": "1 gp",
+ "primary_source": "Player Core",
+ "primary_source_raw": "Player Core pg. 277",
+ "primary_source_category": "Rulebooks",
+ "rarity": "common",
+ "rarity_id": 1,
+ "release_date": "2023-11-15",
+ "resistance": {},
+ "search_markdown": "<traits>\n<trait label=\"Versatile P\" url=\"/Traits.aspx?ID=200\" />\n</traits>\n\n<additional-info>\n**Source** [Player Core](/Sources.aspx?ID=216) pg. 277\n\n<row gap=\"medium\">\n**Price** 1 gp\n\n**Damage** 1d6 B\n\n**Bulk** 1\n</row>\n\n<row gap=\"medium\">\n**Hands** 1\n\n \n\n \n</row>\n\n \n\n<row gap=\"medium\">\n**Category** Simple\n\n**Group** [Club](/WeaponGroups.aspx?ID=5)\n</row>\n</additional-info>\n\n---\n\n<summary>\nThis weapon has a short shaft ending in a metal ball studded with spikes.\n</summary>",
+ "skill_mod": {},
+ "source": [
+  "Player Core"
+ ],
+ "source_raw": [
+  "Player Core pg. 277"
+ ],
+ "source_category": [
+  "Rulebooks"
+ ],
+ "source_markdown": "[Player Core](/Sources.aspx?ID=216) pg. 277",
+ "speed": {},
+ "sub_document_id": [
+  "weapon-group-5"
+ ],
+ "summary": "This weapon has a short shaft ending in a metal ball studded with spikes.",
+ "summary_markdown": "This weapon has a short shaft ending in a metal ball studded with spikes.",
+ "text": "Weapon 0 Morningstar Versatile P Source Player Core pg. 277 Favored Weapon Ayrzul, Milani, Pavnuri, Reshmit of the Heavy Voice, Talons of the Godclaw, The Godclaw, Tlehar Price 1 gp Damage 1d6 B Bulk 1 Hands 1 Type Melee Category Simple Group Club This weapon has a short shaft ending in a metal ball studded with spikes. Critical Specialization Effects Source Core Rulebook pg. 283 Certain feats, class features, weapon runes, and other effects can grant you additional benefits when you make a Strike with certain weapons and get a critical success. This is called a critical specialization effect. The exact effect depends on which weapon group your weapon belongs to, as listed below. You can always decide not to add the critical specialization effect of your weapon. Click here for the full rules on Critical Specialization Effects. Weapon Critical Specialization Club Source Player Core pg. 283 You knock the target away from you up to 10 feet (you choose the distance). This is forced movement. Specific Magic Weapons Belkzen Deadsmasher, Boughshatter, Freedom's Flame, Thorn Brush, Vampire-Fang Morningstar",
+ "trait": [
+  "Versatile"
+ ],
+ "trait_group": [
+  "Weapon"
+ ],
+ "trait_markdown": "[Versatile P](/Traits.aspx?ID=200)",
+ "trait_raw": [
+  "Versatile P"
+ ],
+ "type": "Item",
+ "url": "/Weapons.aspx?ID=363",
+ "weakness": {},
+ "weapon_category": "Simple",
+ "weapon_group": "Club",
+ "weapon_group_markdown": "[Club](/WeaponGroups.aspx?ID=5)",
+ "weapon_type": "Melee",
+ "_fetched_at": "2026-12-05T07:56:07-08:00"
+}

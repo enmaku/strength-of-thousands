@@ -293,6 +293,38 @@ def item_card(s):
     return card
 
 
+# "**Activate—Swirling Scarf** <actions string="Single Action" /> ([manipulate](...)) **Requirements** ...; **Effect** ..."
+# Only named activations: an unnamed "Activate" stays on the item card alone.
+ITEM_ACTIVATION = re.compile(
+    r"\*\*Activate\s*[—–-]\s*([^*]+?)\s*\*\*\s*(?:<actions string=\"([^\"]*)\"\s*/>)?\s*"
+    r"(?:\((.*?)\)(?=\s))?(.*?)(?=\n\s*\n|<column|\*\*Activate|\Z)", re.S)
+
+
+def item_action_cards(s):
+    """An Action-deck card for each named activation of an item (Dancing Scarf -> Swirling Scarf), so a player who
+    gets the item also gets the action as a card. [] when the item has none."""
+    body_md = re.split(r"<title\s+level=\"2\"", s["markdown"].partition("\n---\n")[2])[0]
+    cards = []
+    for name, actions, traits, text in ITEM_ACTIVATION.findall(body_md):
+        name = clean(name)
+        card = {
+            "id": slug(name),
+            "source": (s.get("source_raw") or [""])[0],
+            "title": name,
+            "subtitle": s["name"],  # the action's own name rarely says which item it needs (Jangling Dash)
+            "actions": actions.strip(),
+            "stats": "",
+            # "**Requirements** On your..." -> "Requirements: On your..."
+            "desc": [l for l in clean(re.sub(r"\*\*([^*]+?)\*\*\s*", r"\1: ", text), name).split("\n") if l],
+            "footer": ", ".join(t.strip().capitalize() for t in clean(traits or "").split(",") if t.strip()),
+            "aon_category": "item-activation",
+            "aon_id": s.get("id"), "aon_fetched": s.get("_fetched_at"),
+        }
+        rehash(card)
+        cards.append(card)
+    return cards
+
+
 # ---------- Hero data ----------
 
 CORE_SKILLS = ["acrobatics", "arcana", "athletics", "crafting", "deception", "diplomacy", "intimidation",
@@ -328,8 +360,8 @@ def universal_actions(hero):
 
 
 def hero_actions(hero):
-    """Feats, class features / specials and familiar abilities (passives are dropped later), then the
-    universal basic and skill actions."""
+    """Feats, class features / specials and familiar abilities (passives are dropped later), the named
+    activations of the hero's items ("act:<item>"), then the universal basic and skill actions."""
     b = hero["build"]
     names = [f[0] for f in b.get("feats", [])] + list(b.get("specials", []))
     for fam in b.get("familiars", []):
@@ -339,6 +371,7 @@ def hero_actions(hero):
         if pet.get("type") == "Animal Companion" and pet.get("animal"):
             entries.append(("pet:" + pet["animal"], "Animal Companion", "", pet["name"].split(" - ")[0].strip(),
                             bool(pet.get("mature"))))  # advanced maneuvers only once mature
+    entries += ["act:" + n for n in hero_items(hero)]
     return entries + universal_actions(hero)
 
 
@@ -409,18 +442,27 @@ def action_icons(actions):
     return parts
 
 
+def _icon_size(path):
+    if path not in _icon_px:
+        pm = fitz.Pixmap(str(path))
+        _icon_px[path] = (pm.width, pm.height)
+    return _icon_px[path]
+
+
 def draw_subtitle(page, rect, text, actions, size=10):
-    """Centre `text` followed by action icons on one line inside rect."""
+    """Centre `text` followed by action icons on one line inside rect, shrinking the text if the line is too wide."""
     parts = [("text", text)] + (action_icons(actions) if actions else [])
+    while size > 6:  # e.g. an item action's subtitle is the item's name
+        icons = sum(ICON_H * _icon_size(v)[0] / 411 + 3 for k, v in parts if k == "icon")
+        if text_width("body", text, size) + icons <= rect.width - 4:
+            break
+        size -= 0.25
     items, total = [], 0
     for kind, v in parts:
         if kind == "text":
             w = text_width("body", v, size)
         else:
-            if v not in _icon_px:
-                pm = fitz.Pixmap(str(v))
-                _icon_px[v] = (pm.width, pm.height)
-            pw, ph = _icon_px[v]
+            pw, ph = _icon_size(v)
             w = ICON_H * pw / 411  # 411 px = height of the tallest icon
         items.append((kind, v, w))
         total += w + 3
@@ -891,6 +933,13 @@ def collect_cards(hero, kind, entries=None, explicit=False, fetch=None):
     queue = deque(Entry(*e) if isinstance(e, tuple) else Entry(e) for e in (cfg["names"](hero) if entries is None else entries))
     while queue:
         e = queue.popleft()
+        if e.ref.startswith("act:"):  # an item's named activations (Swirling Scarf); an item with none adds nothing
+            s = fetch(e.ref[4:], "item")
+            for card in item_action_cards(s) if s else []:
+                if (explicit or not is_blacklisted(kind, card["title"], {"name": card["title"]})) \
+                        and not any(c["id"] == card["id"] for c in cards):
+                    cards.append(card)
+            continue
         s = fetch(e.ref, cfg["aon"])
         if not s:
             card = spell_item_card(e.ref, fetch) if kind == "items" else None

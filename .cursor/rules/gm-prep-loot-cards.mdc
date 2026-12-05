@@ -38,6 +38,8 @@ python3 -I cards/generate_custom_cards.py --session N "Scroll of Fleet Step, Bra
 
 A re-run replaces that session's files, so after revising the prep's loot, run the whole list again.
 
+An item with a named activation (Dancing Scarf's *Swirling Scarf*) automatically gets an Action card for it, printed right after the item in the same document. Hand both cards over together.
+
 - Exit 2 means some cards need summaries. Follow the Summarize step in `.claude/skills/generate-custom-card-page/SKILL.md`, then re-run the same command.
 - Every name the script prints as `MISSING` needs fixing: find the AoN spelling, or drop it if it has no rules.
 
