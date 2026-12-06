@@ -25,7 +25,8 @@ cards/cache/pending/custom-<deck>.json and the script exits 2; fill them in and 
 Output: cards/custom/Custom <date time> - Cards.pdf and Custom <date time> - Cards (Back) pgN.pdf.
 With --session N (session loot for GM prep): every entry is an item, and the cards are split by the Consumable trait
 into cards/session-N/Session N - Items.pdf and Session N - Consumables.pdf, each with its own back pages, because
-the two are printed differently. A re-run replaces that session's files. "Scroll of <spell>" and "Wand of <spell>"
+the two are printed differently. A consumable that stays on the character until spent (affixed, attached or worn,
+like a talisman) or has several uses goes with the Items, since the player keeps reading its card. A re-run replaces that session's files. "Scroll of <spell>" and "Wand of <spell>"
 (optionally "(Rank N)") are built from the spell, since AoN has no item per spell.
 
 An item with a named activation ("Activate—Swirling Scarf" on the Dancing Scarf) also gets an Action card for it,
@@ -372,7 +373,16 @@ def main():
     if opts.session is not None:
         # Items and consumables print differently, so each gets its own document (both on the Item template).
         out = g.CARDS / f"session-{opts.session}"
-        is_consumable = lambda card: "consumable" in {t.strip().lower() for t in card["footer"].split(",")}
+        # The Consumables document is for cards torn up on use. A consumable the player keeps reading before it is
+        # spent prints with the Items instead: one affixed, attached or worn (talismans, fulu, worn gadgets) or
+        # one with several uses (Twig of Knowledge and Memory). Spellhearts lack the Consumable trait already.
+        def is_consumable(card):
+            if "consumable" not in {t.strip().lower() for t in card["footer"].split(",")}:
+                return False
+            doc = find_cached(card["title"], "item") or {}  # scrolls are built from the spell: no item doc
+            if re.match(r"\s*(affix|attach|worn)", doc.get("usage") or "", re.I):
+                return False
+            return not re.search(r"not immediately consumed|can be used (?:\w+|\d+) times", doc.get("text") or "", re.I)
         groups, label = {"Consumables": [], "Items": []}, "Items"
         for deck, card in placed:
             if deck == "items":  # an item's action cards follow it, so they go where the item goes

@@ -29,12 +29,12 @@ Run one command per session with every entry, in order of where the party is lik
 python3 -I cards/generate_custom_cards.py --session N "Scroll of Fleet Step, Bracers of Missile Deflection x2, Healing Potion (Lesser) x3, ..."
 ```
 
-`--session N` treats every entry as an item. It splits the cards by AoN's Consumable trait into two separate documents, because items and consumables are printed differently:
+`--session N` treats every entry as an item. It splits the cards by AoN's Consumable trait into two separate documents, because items and consumables are printed differently. The Consumables document is for cards torn up on use. A consumable the player keeps reading before it's spent goes with the Items: anything AoN lists as affixed, attached or worn (talismans, fulu, worn gadgets) and anything with several uses:
 
 | File | Holds |
 |---|---|
-| `cards/session-N/Session N - Items.pdf` + `(Back) pgN.pdf` | permanent items, wands included |
-| `cards/session-N/Session N - Consumables.pdf` + `(Back) pgN.pdf` | potions, elixirs, scrolls, talismans, ammunition, and the rest |
+| `cards/session-N/Session N - Items.pdf` + `(Back) pgN.pdf` | permanent items, wands, and consumables that stay on the character (talismans, fulu, worn gadgets, multi-use) |
+| `cards/session-N/Session N - Consumables.pdf` + `(Back) pgN.pdf` | potions, elixirs, scrolls, ammunition, and the rest |
 
 A re-run replaces that session's files, so after revising the prep's loot, run the whole list again.
 
