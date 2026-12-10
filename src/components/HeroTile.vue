@@ -1,9 +1,27 @@
 <template>
   <q-card flat bordered class="hero-tile">
     <q-card-section class="hero-header q-pb-sm">
-      <div class="text-h6 text-weight-bold">
-        {{ tile.name }}
-        <span v-if="tile.pronouns" class="text-weight-regular sot-muted">· ({{ tile.pronouns }})</span>
+      <div class="row no-wrap items-start justify-between">
+        <div class="text-h6 text-weight-bold">
+          {{ tile.name }}
+          <span v-if="tile.pronouns" class="text-weight-regular sot-muted">· ({{ tile.pronouns }})</span>
+        </div>
+        <q-btn
+          v-if="slug"
+          flat
+          dense
+          round
+          size="sm"
+          color="primary"
+          icon="open_in_new"
+          :href="critcrafterUrl"
+          target="_blank"
+          rel="noopener"
+          aria-label="Open in CritCrafter"
+          class="q-ml-sm"
+        >
+          <q-tooltip>Open in CritCrafter</q-tooltip>
+        </q-btn>
       </div>
       <div v-if="tile.tagline" class="text-caption sot-muted">{{ tile.tagline }}</div>
     </q-card-section>
@@ -138,9 +156,16 @@
 </template>
 
 <script setup>
-defineProps({
+import { computed } from 'vue'
+
+const props = defineProps({
   tile: { type: Object, required: true },
+  slug: { type: String, default: '' },
 })
+
+const critcrafterUrl = computed(
+  () => `https://focusdisorder.com/projects/critcrafter/?hero=${encodeURIComponent(props.slug)}`,
+)
 
 const profItems = [
   { key: 'light', label: 'L', tooltip: 'Light armor proficiency' },

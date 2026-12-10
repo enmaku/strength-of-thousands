@@ -34,6 +34,7 @@
             <HeroTile
               v-if="heroTileFor(hero.slug)"
               :tile="heroTileFor(hero.slug)"
+              :slug="hero.slug"
             >
               <q-btn
                 v-if="gmMode && heroes[hero.slug]?.pathbuilderId"
