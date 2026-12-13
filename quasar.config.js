@@ -7,9 +7,14 @@ import { campaignDevPlugin } from './scripts/campaign-dev-plugin.mjs'
 /** Public path for assets/router. CI sets `GH_PAGES_BASE` (e.g. `/strength-of-thousands/` on github.io). */
 const pagesBase = process.env.GH_PAGES_BASE || '/'
 
+/** Cloudflare Web Analytics token. CI sets it from the repo variable CF_BEACON_TOKEN; unset = no beacon. */
+const cfBeaconToken = process.env.CF_BEACON_TOKEN || ''
+
 export default defineConfig((/* ctx */) => {
   return {
     boot: [],
+
+    htmlVariables: { cfBeaconToken },
 
     css: ['app.css'],
 

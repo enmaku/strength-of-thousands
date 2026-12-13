@@ -34,6 +34,9 @@ jobs:
       - name: Install and build
         env:
           GH_PAGES_BASE: /strength-of-thousands/
+          # Public beacon token, kept out of the source. Set with:
+          #   gh variable set CF_BEACON_TOKEN -R enmaku/strength-of-thousands
+          CF_BEACON_TOKEN: ${{ vars.CF_BEACON_TOKEN }}
         run: |
           npm ci
           npm run lint
