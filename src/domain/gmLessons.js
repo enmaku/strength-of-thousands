@@ -9,6 +9,11 @@ export function getGmLessonSections() {
       label: 'Sessions',
       lessons: [
         {
+          title: 'First Masking Prep',
+          caption: 'GM prep · Study, Tireless Hall, insect attack',
+          href: `${pagesBase}/lessons/0023-first-masking-prep.html`,
+        },
+        {
           title: 'Session 9 Prep',
           caption: 'GM prep · upkeep, Koride hand-in, Starday Tournament',
           href: `${pagesBase}/lessons/0022-session-9-prep.html`,

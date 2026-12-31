@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First Masking Prep — Strength of Thousands</title>
+  <style>
+    :root {
+      --bg: #f7f1e3;
+      --ink: #361f14;
+      --muted: #6f7068;
+      --gold: #b09060;
+      --gold-soft: #f7e3b4;
+      --green: #204050;
+      --green-soft: #e8eff2;
+      --red-earth: #6d3711;
+      --border: #c7aa82;
+      --spoiler-bg: #f5ebe0;
+      --correct: #406010;
+      --wrong: #a04030;
+      --font: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+      --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font);
+      font-size: 1.08rem;
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, var(--green) 0%, #103040 55%, var(--red-earth) 100%);
+      color: #fcf2d1;
+      padding: 2.5rem 1.5rem 2rem;
+    }
+    header .inner, main, nav.toc, footer { max-width: 48rem; margin: 0 auto; }
+    header .kicker {
+      font-family: var(--sans);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      opacity: 0.85;
+      margin: 0 0 0.5rem;
+    }
+    header h1 { font-size: 2rem; line-height: 1.15; margin: 0 0 0.75rem; }
+    header p { margin: 0; opacity: 0.92; font-size: 1rem; }
+    nav.toc {
+      padding: 1rem 1.5rem 0;
+      font-family: var(--sans);
+      font-size: 0.8rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem 0.85rem;
+    }
+    nav.toc a, a { color: var(--green); }
+    main { padding: 1.25rem 1.5rem 4rem; }
+    h2 {
+      color: var(--green);
+      font-size: 1.35rem;
+      margin: 2.25rem 0 0.75rem;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 0.35rem;
+    }
+    h3 { color: var(--red-earth); font-size: 1.08rem; margin: 1.5rem 0 0.5rem; }
+    p { margin: 0 0 1rem; }
+    ul, ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+    li { margin-bottom: 0.35rem; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.91rem; margin: 1rem 0; }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 0.5rem 0.65rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: var(--gold-soft);
+      font: 700 0.76rem var(--sans);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .callout, .spoiler-box {
+      padding: 1rem 1.15rem;
+      margin: 1.25rem 0;
+      font-size: 0.97rem;
+    }
+    .callout { background: var(--green-soft); border-left: 4px solid var(--green); }
+    .spoiler-box { background: var(--spoiler-bg); border: 1px solid var(--border); }
+    .spoiler-box strong { color: var(--red-earth); }
+    .tag {
+      display: inline-block;
+      font: 700 0.64rem var(--sans);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: var(--gold-soft);
+      color: var(--red-earth);
+      border: 1px solid var(--border);
+      padding: 0.05rem 0.4rem;
+      vertical-align: middle;
+    }
+    .tag.stretch { background: #efe2ef; color: #5a2a5a; }
+    .tag.cut { background: #f6e0d8; color: #8a3a22; }
+    .tag.canon { background: #e4eee6; color: #2a5030; }
+    .tag.warn { background: #f6e0d8; color: #8a3a22; }
+    .tag.owed { background: #f7e3b4; color: #6d3711; }
+    .quiz {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 1.25rem;
+      margin: 1.5rem 0;
+    }
+    .quiz h2 { margin-top: 0; }
+    .quiz button {
+      font: 0.83rem var(--sans);
+      background: var(--green);
+      color: #fff;
+      border: 0;
+      padding: 0.48rem 0.85rem;
+      margin: 0.3rem 0.3rem 0.3rem 0;
+      cursor: pointer;
+    }
+    .feedback { min-height: 1.4em; margin: 0.5rem 0 1.25rem; font-weight: 600; }
+    .feedback.correct { color: var(--correct); }
+    .feedback.wrong { color: var(--wrong); }
+    .cite { color: var(--muted); font-size: 0.8rem; }
+    .nav-lessons { font: 0.85rem var(--sans); }
+    footer {
+      padding: 1.5rem 1.5rem 3rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font: 0.83rem var(--sans);
+    }
+    @media (max-width: 600px) {
+      body { font-size: 1rem; }
+      table { display: block; overflow-x: auto; }
+    }
+    @media print {
+      nav.toc, .quiz button { display: none; }
+      body { background: #fff; font-size: 10.5pt; }
+      header { padding: 1rem; }
+      main { padding-bottom: 1rem; }
+      h2 { break-after: avoid; }
+      table, .callout, .spoiler-box { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="inner">
+    <p class="kicker">Strength of Thousands · Book 1 Ch 2 finale</p>
+    <h1>The First Masking</h1>
+    <p>Study is one roll each at the top. Then Tireless Hall: the cohort make their masks, put them on together, and the walls come in. They end the night as attendants, at level 3.</p>
+  </div>
+</header>
+
+<nav class="toc">
+  <a href="#before">Before the session</a>
+  <a href="#thesis">Thesis</a>
+  <a href="#run">Run order</a>
+  <a href="#study">Study</a>
+  <a href="#ceremony">Ceremony</a>
+  <a href="#masks">PC masks</a>
+  <a href="#fight">The attack</a>
+  <a href="#after">Aftermath</a>
+  <a href="#risks">Risks</a>
+  <a href="#quiz">Self-check</a>
+</nav>
+
+<main>
+  <p class="nav-lessons">
+    <a href="0015-spirit-masks.html">Spirit masks handout</a> ·
+    <a href="0007-academia-downtime-gm-prep.html">Academia downtime</a> ·
+    <a href="0009-player-tie-ins-gm-prep.html">Player tie-ins</a> ·
+    <a href="../reference/sot-campus-npcs.html">Campus NPCs</a> ·
+    <a href="../reference/sot-session-log.md">Session log</a>
+  </p>
+
+  <div class="callout" style="border-left-color:var(--red-earth);background:#f6e0d8">
+    <strong>The session log stops at Session 8.</strong> Koride's hand-in and the Starday Tournament have been played but not written up. Check these from memory before you start:
+    <ul style="margin-bottom:0">
+      <li>How did Starday end, and who won or lost a bout? Mafika can mention it, and classmates will.</li>
+      <li>Did Yggostrus get the warm moment with Koride? It changes whether she helps with that mask.</li>
+      <li>Did they win the <em>Onyx Dog</em> figurine, and who holds it?</li>
+      <li>Is anyone carrying an injury, a promise or a grudge that should show up in the hall?</li>
+    </ul>
+  </div>
+
+  <section id="before">
+    <h2>Before the session</h2>
+    <p>The book says players should have time to choose their masks, because the character is known by it for the rest of their career. Don't make them decide cold. Send this a few days ahead:</p>
+    <div class="spoiler-box">
+      <p style="margin:0"><em>Next session is your First Masking. You'll shape a mask and wear it for the first time, and it's how the Magaambya will know you from then on. Before we play, decide: (1) what it looks like (an animal is usual; a celestial body or supernatural beast is fine), (2) one material or detail you add by hand, and what it's from, (3) who, if anyone, is in the audience for you. Keep it to yourself until the ceremony if you like. The spirit masks handout explains what the mask does.</em></p>
+    </div>
+    <ul>
+      <li><strong>Say plainly:</strong> the mask is mundane tonight. No bonuses, no investing. Powers come later (familiar feat, transfer or crafting).</li>
+      <li><strong>Bring:</strong> Pathbuilder up to date, beads (the physical ones, if you use them), and minis or tokens for five PCs, eidolon and MODU.</li>
+      <li><strong>Optional:</strong> ask each player to sketch or find a picture of their mask. Put them on the table during the fight.</li>
+    </ul>
+  </section>
+
+  <section id="thesis">
+    <h2>Session thesis</h2>
+    <div class="callout">
+      <strong>Session thesis:</strong> a mask shows who you hope to be, and you find out what it costs the moment you put it on.
+      The cohort spend the first half saying who they are, and the attack asks them to act like it: protect a bystander, hold ground, or deal with a creature that is being forced to hurt them.
+      <span class="cite">Theme: masks and renamed identity (<a href="../reference/sot-thematic-guide.html">thematic guide</a>).</span>
+    </div>
+  </section>
+
+  <section id="run">
+    <h2>Run order</h2>
+    <table>
+      <thead><tr><th>#</th><th>Beat</th><th>Time</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Beads, recap, Study rolls</td><td>25 min</td></tr>
+        <tr><td>2</td><td>Getting dressed, arriving, who's in the seats</td><td>20 min</td></tr>
+        <tr><td>3</td><td>Takulu's speech and the other cohorts (montage)</td><td>15 min</td></tr>
+        <tr><td>4</td><td><strong>The PCs' masks</strong></td><td>45 min</td></tr>
+        <tr><td>5</td><td>Donning, then the attack</td><td>75 min</td></tr>
+        <tr><td>6</td><td>Aftermath and level 3</td><td>20 min</td></tr>
+      </tbody>
+    </table>
+    <p>Those times are estimates and add up to 3 hours 20 minutes. If your nights are shorter, shrink 2 and 3. If you have to stop early, stop on the walls bursting. Never split the mask-making from the donning.</p>
+  </section>
+
+  <section id="study">
+    <h2>Study — one roll each</h2>
+    <p>Roll a skill of the chosen branch against the standard DC for its <em>current</em> level: level 0 is DC 14, level 1 is DC 15, level 2 is DC 16. Critical success +2, success +1, critical failure skips the next Study. <span class="cite">See <a href="0007-academia-downtime-gm-prep.html">academia downtime</a>.</span></p>
+    <ul>
+      <li><strong>Roll before the level-up.</strong> On the hero file, Taraan is at Uzunjati 2, the current cap. A success earns a star, which becomes branch level 3 when the party reaches level 3 tonight: that grants <em>Magaambyan Attendant</em> Dedication as a bonus feat. Check the sheet first.</li>
+      <li><strong>Solanum.</strong> You ruled in S8 that the cohort's help gives an edge on this roll. Decide the number now (a +2 circumstance bonus is my suggestion) and have one player say how they helped. If it still fails, give Solanum a small win before the mask: a classmate asks <em>them</em> for help.</li>
+      <li><strong>Classroom advantages</strong> from Spire Dorm friendships apply. Ask who has one.</li>
+      <li><strong>Zuma's tattoos fade</strong> at this Study. One line: the four hear each other one last time. Ask what they say.</li>
+    </ul>
+    <p><strong>Park the rest.</strong> Zuma's hint, Ahassunu, Lesedi and Taraan's archive aside were pencilled into a long Study night. None of them belong in front of the ceremony.</p>
+  </section>
+
+  <section id="ceremony">
+    <h2>Tireless Hall</h2>
+    <p><span class="cite">kindled-magic.txt, printed pp. 43–45, "The First Masking."</span></p>
+    <ul>
+      <li><strong>The place:</strong> a large wood-panelled auditorium seating over a hundred, benches rising to the north, the south end below ground, a balcony above the lower rows. Named for Golden Snake; people say nobody tires inside.</li>
+      <li><strong>The mood:</strong> solemn until every mask is made, then joyful. Everyone is in their finest.</li>
+      <li><strong>Who's there:</strong> Takulu (leading), Koride, Zuma, Mafika, the Spire initiates, and friends and family. Ask each player who came for them, and who they wish had.</li>
+    </ul>
+
+    <h3>Takulu's speech</h3>
+    <p>Read the boxed text on p. 45. Its points, if you'd rather say it your way: people gain other names and faces over time; the mask shows who you are underneath and who you hope to become; you may wear it openly or show it only to those you trust. Then the steps: shape it, hold it and meditate while your cohort finishes, don them <em>together</em> on his signal.</p>
+    <p><strong>Each initiate</strong> gets one plain wooden mask with eye slits, plus cloth, beads, feathers and metal. No check is needed. Hands do the craft, but the final shape comes from the spirit.</p>
+
+    <h3>The other cohorts — two minutes each, no more</h3>
+    <table>
+      <thead><tr><th>Order</th><th>Students and masks</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td><strong>Anchor Root</strong>: crested porcupine, frilled with lucky bones (established). <strong>Chizire</strong>: monitor lizard, dozing. <strong>Esi</strong>: lioness, immaculate.</td></tr>
+        <tr><td>2</td><td><strong>Ignaci</strong>: magpie. <strong>Okoro</strong>: tortoise (pointedly not a butterfly). <strong>Tzeniwe</strong>: peacock spider with crooked eyes, the kids "helped" (established).</td></tr>
+        <tr><td>3</td><td><strong>Haibram</strong>: flying squirrel. <strong>Mariama</strong>: mongoose. <strong>Noxolo</strong>: crane.</td></tr>
+      </tbody>
+    </table>
+    <p class="cite">Masks not marked "established" are suggestions. Change them freely. Teachers help everyone, but Koride only helps students she likes: Anchor Root, Chizire, Haibram.</p>
+  </section>
+
+  <section id="masks">
+    <h2>The PCs' masks</h2>
+    <p>This is the heart of the night. Give each PC the same shape and about eight minutes:</p>
+    <ol>
+      <li>"What do your hands add?" The player describes the material and where it came from.</li>
+      <li>A teacher steps in with one short line or a touch.</li>
+      <li>The mask changes in their hands. <em>You</em> describe one thing they didn't choose, then let them accept it or reshape it. Their say is final.</li>
+      <li>Ask the question below, quietly. "I don't know yet" is a real answer.</li>
+      <li>One other player says what their character sees.</li>
+    </ol>
+    <table>
+      <thead><tr><th>PC</th><th>Teacher and touch</th><th>Question</th><th>Don't</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cy'An</strong></td><td>Takulu, remembering the door: he holds the mask for them so their hands are free and empty.</td><td>"Who wears this when there's nothing to fix?"</td><td>Force an answer. Being offered another face isn't obviously a gift.</td></tr>
+        <tr><td><strong>Lithrei</strong></td><td>Takulu or Zuma. For one breath the mask looks like it's waiting for someone else.</td><td>"Whose face is this, just for that breath?"</td><td>Let the passenger speak, name it, or mention Uduak.</td></tr>
+        <tr><td><strong>Solanum</strong></td><td>Mafika: "Be here." The wood feels like something still growing.</td><td>"What is this face going to grow into?"</td><td>Name Akiton, the Mandibles or Jatembe. Images only.</td></tr>
+        <tr><td><strong>Taraan</strong></td><td>Takulu. A warmth, as if someone is looking over his shoulder, pleased.</td><td>"You named yourself. Who did you name yourself after?"</td><td>Say "Ird", or have Soralyon announce anything.</td></tr>
+        <tr><td><strong>Yggostrus</strong></td><td>Koride, if S9 went warmly: she helps, uninvited, and doesn't measure anything. Otherwise Takulu.</td><td>"Is this a face you chose, or one you were given?"</td><td>Explain or confirm the curse.</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Companions:</strong> ask Yggostrus's player whether the eidolon gets a mark on it too, and Cy'An's whether MODU does. One sentence each.</p>
+
+    <h3>The urn</h3>
+    <div class="callout">
+      <strong>Say this out of character before anyone decides:</strong> the urn is optional. Initiates <em>may</em> leave their beads; they no longer need to wear them. Keeping them costs nothing, and bead cantrips stay either way.
+      <p style="margin:0.5rem 0 0">Two PCs carry heavy skull beads: Yggostrus (Umbo) and Solanum (their first kill). Give each a silent moment at the urn. Don't push either way.</p>
+      <p style="margin:0.5rem 0 0"><span class="tag warn">GM call</span> Decide what happens to "everyone gets a bead every session" now that they're attendants. My suggestion: keep it, since strings can hold more than initiate beads. Hand tonight's out after the fight.</p>
+    </div>
+
+    <h3>The warning</h3>
+    <p>While they meditate, anyone who beats <strong>DC 20 Perception</strong> (roll secretly) hears grinding inside the walls. Takulu doesn't hear it. A hero who speaks up gets to act before the first round: move, ready, or pull someone clear. The attack still comes as the masks go on.</p>
+  </section>
+
+  <section id="fight">
+    <h2>The attack</h2>
+    <div class="spoiler-box">
+      <p style="margin:0"><em>Takulu raises his hand. Five masks go on as one. For a moment you see the hall through your new face. Then the wall bursts inward, and beetles the size of carts come scrambling over one another on a tide of chittering legs.</em></p>
+    </div>
+
+    <h3>Who's on the PCs</h3>
+    <p>The book's five bugs are 120 XP: Severe for four heroes, between Moderate (100) and Severe (150) for your five. <strong>I suggest adding one flash beetle and one centipede</strong>, for 150. Hold the extras behind the breach and bring them in on round 2 only if the party is cruising.</p>
+    <table>
+      <thead><tr><th>Foe</th><th>Defences</th><th>Attacks</th><th>Behaviour</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Goliath beetle</strong> (weak giant stag beetle), creature 3</td><td>AC 20, HP 40; Fort +11, Ref +7, Will +6; Perception +8<br>Speed 20, fly 20, burrow 10</td><td>Mandibles +11, 2d8+3 P<br>Foot +9, 1d10+3 B<br>Trample (3 actions): Medium or smaller, DC 19</td><td>Lumbers at the nearest hero. Fights until dead.</td></tr>
+        <tr><td><strong>Flash beetle</strong> ×2 (+1), creature −1</td><td>AC 16, HP 6; Fort +5, Ref +8, Will +4; Perception +6<br>Speed 20, fly 15</td><td>Mandibles +8 (agile, finesse), 1d4+1 P<br>Light Flash (1 action): 10 ft, DC 17 Fort or dazzled 1 minute</td><td>Flanks with the goliath. If damaged, flashes and flees.</td></tr>
+        <tr><td><strong>Giant centipede</strong> ×2 (+1), creature −1</td><td>AC 15, HP 8; Fort +7, Ref +6, Will +2; Perception +6<br>Speed 30, climb 30</td><td>Mandibles +6, 1d4−1 P plus venom: DC 14 Fort, 1d4 poison; stage 2 off-guard; stage 3 clumsy 1, fatigued</td><td>Goes for whoever hangs back. If damaged, bites that hero, then flees.</td></tr>
+      </tbody>
+    </table>
+    <p class="cite">Stats from Archives of Nethys (Monster Core), with the weak adjustment applied to the beetle. Trample deals its foot damage, 1d10+3, with a basic Reflex save.</p>
+
+    <h3>Make the masks matter</h3>
+    <ul>
+      <li><strong>First turn only:</strong> ask "What does your mask look like as you do that?"</li>
+      <li><strong>Once each:</strong> an action true to the face they made earns a +1 circumstance bonus. Homebrew, so announce it or skip it.</li>
+      <li><strong>Something to protect:</strong> place one bystander within reach of a centipede. Tzeniwe's children or a PC's own guest work best. Put them at risk, not to death.</li>
+      <li><strong>Terrain</strong> (my suggestion): rising benches are difficult terrain; the balcony is a good perch for flyers and casters.</li>
+    </ul>
+
+    <h3>Round by round, around them</h3>
+    <p>Narrate one line at the top of each round, matched to how the PCs are doing: if they're struggling, the insects are winning everywhere.</p>
+    <ul>
+      <li>Mafika cracks a carapace with a staff.</li>
+      <li>Takulu throws <em>glitterdust</em> on a centipede and hustles spectators out.</li>
+      <li>Haibram leaps onto a giant bee in mid-air.</li>
+    </ul>
+    <p>When the PCs' fight ends, everyone else wins theirs too.</p>
+
+    <h3>Mercy</h3>
+    <p>These animals are being compelled. Nobody knows that yet, but a PC who tries to drive one off or spare it is acting well. Let DC 16 Nature show that the goliath is frightened and not hunting. Solanum may feel this one; give them the choice and don't comment.</p>
+    <p><span class="tag warn">GM call</span> If PCs go down, use the teachers: someone drags them clear and stabilizes them. The ceremony shouldn't end in a PC death.</p>
+  </section>
+
+  <section id="after">
+    <h2>Aftermath</h2>
+    <ol>
+      <li><strong>Koride</strong> examines the remains and says, to no one in particular, that these creatures don't work together and must have been compelled. If the party showed her the bark runes, she looks at them. She names no cause.</li>
+      <li><strong>Mafika and Zuma</strong> go into the tunnels after the stragglers.</li>
+      <li><strong>Takulu</strong> starts to say "initiates," corrects himself with pride to <em>attendants</em>, and asks them to see everyone safely out before resting.</li>
+      <li><strong>Close</strong> on the mask. Ask each player: "Do you take it off, or leave it on?" End there.</li>
+    </ol>
+    <p><strong>Hold for next time:</strong> Takulu and Koride's summons on the steps of Archhorn Library opens Chapter 3.</p>
+
+    <h3>Level 3 and loot</h3>
+    <ul>
+      <li>Everyone reaches level 3, whatever the XP count says. Level up between sessions, and apply any starred branch levels.</li>
+      <li>Branch caps at level 3: primary 3, secondary still 1.</li>
+      <li>No new treasure in this scene, so there are no new cards to print. The spirit mask is a story object until it gains powers. Hand out anything still on the unclaimed sheets.</li>
+    </ul>
+  </section>
+
+  <section id="risks">
+    <h2>Table risks</h2>
+    <ul>
+      <li><strong>Mask turns run long or one player freezes.</strong> Offer two concrete details and let them pick. Go first with whoever is most ready.</li>
+      <li><strong>The others drift.</strong> Step 5 of each turn gives someone else a line. Ask a different player each time.</li>
+      <li><strong>You narrate their meaning for them.</strong> Ask, describe one detail, stop.</li>
+      <li><strong>The NPC montage eats the night.</strong> One sentence per mask if you're behind.</li>
+      <li><strong>Reflex.</strong> Trample is a basic Reflex save, and most of the party is only trained in it. Don't trample a cluster on round 1.</li>
+      <li><strong>Light Flash and dazzled</strong> slow play. Use one flash at a time.</li>
+    </ul>
+  </section>
+
+  <section id="quiz" class="quiz">
+    <h2>Self-check</h2>
+
+    <h3>1. When do the insects break through?</h3>
+    <button onclick="check(this,'a')">A. During Takulu's speech</button>
+    <button onclick="check(this,'b')">B. As the PCs don their masks</button>
+    <button onclick="check(this,'c')">C. After the celebration</button>
+    <div class="feedback" data-answer="b"></div>
+
+    <h3>2. What does shaping a mask require?</h3>
+    <button onclick="check(this,'a')">A. No check at all</button>
+    <button onclick="check(this,'b')">B. A Crafting check</button>
+    <button onclick="check(this,'c')">C. A branch skill check</button>
+    <div class="feedback" data-answer="a"></div>
+
+    <h3>3. Why roll Study before the level-up?</h3>
+    <button onclick="check(this,'a')">A. The DC rises at level 3</button>
+    <button onclick="check(this,'b')">B. Tattoos give a bonus</button>
+    <button onclick="check(this,'c')">C. A starred level applies when they level up</button>
+    <div class="feedback" data-answer="c"></div>
+
+    <h3>4. What does a damaged flash beetle do?</h3>
+    <button onclick="check(this,'a')">A. Fights to the death</button>
+    <button onclick="check(this,'b')">B. Uses Light Flash and flees</button>
+    <button onclick="check(this,'c')">C. Burrows under a hero</button>
+    <div class="feedback" data-answer="b"></div>
+  </section>
+
+  <section id="log">
+    <h2>After you run it</h2>
+    <p>Write down each mask (shape, added detail, the answer to the question), what went in the urn, Study results, and who protected whom. Those masks come back at later rank ceremonies.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Teaching workspace · Lesson 0023 · Session prep · <em>Kindled Magic</em> Chapter 2, "The First Masking."</p>
+</footer>
+
+<script>
+function check(button, choice) {
+  let feedback = button.nextElementSibling;
+  while (feedback && !feedback.classList.contains('feedback')) {
+    feedback = feedback.nextElementSibling;
+  }
+  const answer = feedback.getAttribute('data-answer');
+  const correct = choice === answer;
+  feedback.textContent = correct ? 'Correct.' : 'Not quite — re-read the matching section above.';
+  feedback.className = 'feedback answered ' + (correct ? 'correct' : 'wrong');
+}
+</script>
+</body>
+</html>
