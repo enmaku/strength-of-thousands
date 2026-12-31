@@ -199,7 +199,9 @@
         "Teacher Alt",
         "Oat",
         "Ott",
-        "Kuluot"
+        "Kuluot",
+        "Teacher Ought",
+        "teacher Otis"
       ],
       "type": "npc",
       "notes": "Cascade Bearer mentor; group interview; kind mathematician. Do not add short synonym \"Up\" — corrupts common words (e.g. right side up)."
@@ -218,7 +220,9 @@
         "Kuride",
         "Kurita",
         "Corridor",
-        "Coridae"
+        "Coridae",
+        "Queride",
+        "Query Day"
       ],
       "type": "npc",
       "notes": "Rain-Scribe entomologist; acerbic; AP keystone faculty."
@@ -267,7 +271,11 @@
       "canonical": "MODU",
       "synonyms": [
         "Modu",
-        "MoDoo"
+        "MoDoo",
+        "Vodou",
+        "Bodu",
+        "Hermodu",
+        "Moju"
       ],
       "type": "npc",
       "notes": "Cy'An's prototype construct; Mobile Oven Defense Unit. Always capitalized in prose — it is an acronym, never \"Modu\". Table also says toaster."
@@ -311,7 +319,15 @@
         "Solana",
         "Drew's character",
         "Solanim",
-        "Salon"
+        "Salon",
+        "Salam",
+        "Saladin",
+        "Salaam",
+        "Solano",
+        "Silana",
+        "Solon",
+        "Solonim",
+        "Serenisal"
       ],
       "type": "pc",
       "notes": "Drew's PC; fruit leshy magus."
@@ -326,7 +342,11 @@
         "Lisa's character",
         "Taran",
         "Turan",
-        "Tyron"
+        "Tyron",
+        "Daron",
+        "Teran",
+        "Teron",
+        "Doron"
       ],
       "type": "pc",
       "notes": "Lisa's PC; skyborn tengu cleric/witch; obsessed with learning to fly."
@@ -387,7 +407,9 @@
         "Halber",
         "Hallburn",
         "Highbrim",
-        "Haybrum"
+        "Haybrum",
+        "Heiberg",
+        "Hybrim"
       ],
       "type": "npc",
       "notes": "Spire Dorm cohort; Tempest-Sun dwarf daredevil."
@@ -545,7 +567,11 @@
         "Lythry",
         "Lithu",
         "Lithri",
-        "Liz"
+        "Liz",
+        "Withery",
+        "Lethry",
+        "Lithry",
+        "Leth"
       ],
       "type": "pc",
       "notes": "Xander's PC; haunted light oracle / investigator."
@@ -638,7 +664,11 @@
     {
       "canonical": "Mafika Ayuwari",
       "synonyms": [
-        "Mafika"
+        "Mafika",
+        "Mafica",
+        "Mifika",
+        "Iwari",
+        "Ayoari"
       ],
       "type": "npc",
       "notes": "Tempest-Sun faculty; Ruby Phoenix celebrity; passed the pugwampi assignment down the line (session 2)."
@@ -1150,6 +1180,78 @@
       ],
       "type": "item",
       "notes": "Session 8: Zuma's patchwork hat, now Solanum's; +1 Arcana, casts Prestidigitation."
+    },
+    {
+      "canonical": "Tian Xia",
+      "synonyms": [
+        "Tianja"
+      ],
+      "type": "term",
+      "notes": "Continent; Mafika competed in a tournament there."
+    },
+    {
+      "canonical": "Admonishing Ray",
+      "synonyms": [
+        "Armonishing Ray",
+        "Embalaging Ray",
+        "Elbanco",
+        "El Bonco",
+        "Elbanc"
+      ],
+      "type": "term",
+      "notes": "Nonlethal spell-attack; useless against constructs. STT/table garbles; keep table jokes as said when clearly a joke."
+    },
+    {
+      "canonical": "Horizon Thunder Sphere",
+      "synonyms": [
+        "horizon thunder sphere"
+      ],
+      "type": "term"
+    },
+    {
+      "canonical": "Needle Darts",
+      "synonyms": [
+        "Needled Arts"
+      ],
+      "type": "term"
+    },
+    {
+      "canonical": "Vitality Lash",
+      "synonyms": [],
+      "type": "term"
+    },
+    {
+      "canonical": "onyx dog figurine",
+      "synonyms": [
+        "onyx dog",
+        "Wondrous figurine onyx dog"
+      ],
+      "type": "term",
+      "notes": "Session 9 tournament prize (wondrous figurine)."
+    },
+    {
+      "canonical": "Bramble Champion",
+      "synonyms": [],
+      "type": "term",
+      "notes": "Session 9: painted champion construct in bout three."
+    },
+    {
+      "canonical": "Negate Aroma",
+      "synonyms": [
+        "Negatorama",
+        "Negatorma"
+      ],
+      "type": "term",
+      "notes": "Arcane spell scroll fed to Erudite."
+    },
+    {
+      "canonical": "revealing light",
+      "synonyms": [
+        "fairy fire",
+        "Fairy Fire"
+      ],
+      "type": "term",
+      "notes": "Remaster name for faerie fire / glitterdust."
     }
   ],
   "flagOnly": []

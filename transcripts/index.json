@@ -70,5 +70,13 @@
     "sessionId": "strength-of-thousands-session-08",
     "label": "Session 8",
     "editedUrl": "https://enmaku.github.io/strength-of-thousands/transcripts/strength-of-thousands/session-08/edited.json"
+  },
+  {
+    "campaign": "strength-of-thousands",
+    "sessionDir": "session-09",
+    "sessionNumber": 9,
+    "sessionId": "strength-of-thousands-session-09",
+    "label": "Session 9",
+    "editedUrl": "https://enmaku.github.io/strength-of-thousands/transcripts/strength-of-thousands/session-09/edited.json"
   }
 ]
