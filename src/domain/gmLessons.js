@@ -9,6 +9,11 @@ export function getGmLessonSections() {
       label: 'Sessions',
       lessons: [
         {
+          title: 'Masking NPC Cards',
+          caption: 'GM only · students and teachers, combat-ready',
+          href: `${pagesBase}/lessons/0024-masking-npc-cards.html`,
+        },
+        {
           title: 'First Masking Prep',
           caption: 'GM prep · Study, Tireless Hall, insect attack',
           href: `${pagesBase}/lessons/0023-first-masking-prep.html`,
