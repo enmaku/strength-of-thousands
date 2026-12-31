@@ -141,3 +141,7 @@ _Avoid_: Chapter divider (chapters are prose only), section marker
 **Reveal**:
 The `revealed` boolean on a **beat** — the only visibility state a beat has. Reveal and "played" are the same thing: the GM only ever reveals history, never the future. `confidence` tracks played/firm/projected/optional separately and is GM-only metadata.
 _Avoid_: Publish, unhide, spoiler toggle
+
+**Campaign assistant**:
+A conversational helper that answers players' and the GM's questions about the campaign so far — what happened, who someone is, what a hero carries — drawing only on **player-visible** material (published transcripts, hero files, revealed Timeline beats, the transcript glossary, published player rules handouts, relationship state). It never knows more than the players could already read, so it cannot spoil. Replaces the copy-a-prompt-into-ChatGPT flow on the Transcripts page. May later take an in-world persona name; "Campaign assistant" stays the domain term.
+_Avoid_: Chatbot, AI, transcript assistant (the material is wider than transcripts), GM assistant
