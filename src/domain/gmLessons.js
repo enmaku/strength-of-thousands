@@ -9,6 +9,11 @@ export function getGmLessonSections() {
       label: 'Sessions',
       lessons: [
         {
+          title: 'Masking Fight Tracker',
+          caption: 'GM only · initiative, waves, HP and NPC strategy',
+          href: `${pagesBase}/lessons/0025-masking-tracker.html`,
+        },
+        {
           title: 'Masking NPC Cards',
           caption: 'GM only · students and teachers, combat-ready',
           href: `${pagesBase}/lessons/0024-masking-npc-cards.html`,
